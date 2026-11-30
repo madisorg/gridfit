@@ -1,7 +1,7 @@
 {
 "/": [
-"71c447ea493ef3a1",
-"2026-11-23"
+"9e4a638b8731155a",
+"2026-11-30"
 ],
 "/4en-s-a/": [
 "a57d9bceff8a9aed",
@@ -124,8 +124,8 @@
 "2026-11-13"
 ],
 "/abb-fimer/pvi-inverters-via-vsn300-vsn700/": [
-"fb5319202bbf7e9b",
-"2026-11-23"
+"a7a9c98ad0441d07",
+"2026-11-30"
 ],
 "/abb-fimer/terra-ac-ocpp/": [
 "949714cb77ddb9f7",
@@ -448,8 +448,8 @@
 "2026-11-12"
 ],
 "/afore/inverters-with-a-solarman-wi-fi-lan-logger-stick/": [
-"b273997be462e294",
-"2026-11-23"
+"d7501e87ff2013d1",
+"2026-11-30"
 ],
 "/afore/model/af1-5k-asl-1/": [
 "00b305f2d9a7c71c",
@@ -1048,16 +1048,20 @@
 "2026-11-12"
 ],
 "/alpha-ess/": [
-"785831448b2ce18d",
-"2026-11-12"
+"9bcf50216c50bd37",
+"2026-11-30"
 ],
 "/alpha-ess/model/alp150-0-4/": [
 "f8b471e0bed15b61",
 "2026-11-13"
 ],
+"/alpha-ess/smile-g3-evct11/": [
+"55014258de6f4f54",
+"2026-11-30"
+],
 "/alpha-ess/smile-storion/": [
-"b33ffafe454de10c",
-"2026-11-23"
+"d9236c0dc75f9c2e",
+"2026-11-30"
 ],
 "/alphatec/": [
 "b29c05c013175748",
@@ -1268,12 +1272,12 @@
 "2026-11-13"
 ],
 "/anker-solix/solix-solarbank-plug-in/": [
-"9155b0c20dbfc70b",
-"2026-11-23"
+"3070a2a9ccdea6a1",
+"2026-11-30"
 ],
 "/anker-solix/solix-x1-hybrid/": [
-"60d5b7f6205cd7ec",
-"2026-11-23"
+"2806fbd5b978ef17",
+"2026-11-30"
 ],
 "/aohai/": [
 "d4b2c414e9d6f322",
@@ -1392,12 +1396,12 @@
 "2026-11-12"
 ],
 "/apsystems/ds3-qs1-qt2-yc-microinverters/": [
-"62060b3dffa06d4c",
-"2026-11-23"
+"49c78fdb1f9c1df4",
+"2026-11-30"
 ],
 "/apsystems/ez1-plug-in-microinverter/": [
-"c220d4487c2406ff",
-"2026-11-23"
+"1fe1972416375d81",
+"2026-11-30"
 ],
 "/apsystems/model/els-3k/": [
 "1dd7506035c08d7f",
@@ -2128,8 +2132,8 @@
 "2026-11-12"
 ],
 "/base-power/base-power-home-battery/": [
-"9766e760f5e66cfe",
-"2026-11-23"
+"804ad25e0177d2d9",
+"2026-11-30"
 ],
 "/bateria-energy-technology-xi-an-co-ltd/": [
 "583a2eab2d10d1f5",
@@ -2188,8 +2192,8 @@
 "2026-11-12"
 ],
 "/beny/beny-chargers-wi-fi/": [
-"e4de2e44d82d07ae",
-"2026-11-12"
+"3c2bb81e1a5cedb5",
+"2026-11-30"
 ],
 "/bernecker-engineering/": [
 "6b6c63a4103e7ac3",
@@ -2260,32 +2264,32 @@
 "2026-11-13"
 ],
 "/bluetti/": [
-"a3522d305febd736",
-"2026-11-12"
+"f7aab1d792cdf3b6",
+"2026-11-30"
 ],
 "/bluetti/bluetti-modbus/": [
-"71524c359f7d5294",
-"2026-11-12"
+"9ad20b1c2f99845e",
+"2026-11-30"
 ],
 "/bluetti/bluetti-power-stations-over-bluetooth/": [
 "a64f5266e0877916",
 "2026-11-23"
 ],
 "/bluetti/model/ep600/": [
-"41a8a5280c721a2c",
-"2026-11-13"
+"e6990fcd2222f16f",
+"2026-11-30"
 ],
 "/bluetti/model/ep760/": [
-"1b38f2f17e7f5dac",
-"2026-11-13"
+"673f014dc717f3f6",
+"2026-11-30"
 ],
 "/bmw/": [
 "33623f8c2b46533d",
 "2026-11-12"
 ],
 "/bmw/bmw-wallbox-ocpp-2-0-1/": [
-"a33203a505bb165e",
-"2026-11-23"
+"6f55c801293b7239",
+"2026-11-30"
 ],
 "/bmw/i-wallbox/": [
 "9c0e48912684f622",
@@ -2368,16 +2372,16 @@
 "2026-11-12"
 ],
 "/brands/": [
-"855c9c76200f2682",
-"2026-11-23"
+"06357e67abd0c897",
+"2026-11-30"
 ],
 "/byd/": [
 "67ef3b2b2f8c68de",
 "2026-11-12"
 ],
 "/byd/battery-box-power-box/": [
-"f284fc27d058e73c",
-"2026-11-12"
+"b898ffda681dd3da",
+"2026-11-30"
 ],
 "/bytewatt-technology-co-ltd/": [
 "a809bc7df3c3ab6a",
@@ -2404,8 +2408,8 @@
 "2026-11-12"
 ],
 "/canadian-solar/ep-cube/": [
-"b9dbcc033a4e62d7",
-"2026-11-23"
+"c8cf306306edc03a",
+"2026-11-30"
 ],
 "/carlo-gavazzi/": [
 "6dbbf4a536d6d8f5",
@@ -2536,8 +2540,8 @@
 "2026-11-12"
 ],
 "/changes/": [
-"021d4f9e33b47f9e",
-"2026-11-23"
+"5971b89c737ebe1a",
+"2026-11-30"
 ],
 "/charge-amps/": [
 "07c96a6b8b74b312",
@@ -3220,8 +3224,8 @@
 "2026-11-13"
 ],
 "/danfoss/tlx-pro-series/": [
-"efb76a8a1e29a637",
-"2026-11-23"
+"ea0e2be67ba3d1be",
+"2026-11-30"
 ],
 "/danfoss/triplelynx-tlx-tlx-plus/": [
 "08a9240224b06219",
@@ -3504,32 +3508,32 @@
 "2026-11-12"
 ],
 "/deye/sun-g-string-inverters/": [
-"1dbb68dd694f1e93",
-"2026-11-23"
+"0c8c92714fab8ad1",
+"2026-11-30"
 ],
 "/deye/sun-m-sun-g3-microinverters/": [
-"de83fca296f7abea",
-"2026-11-23"
+"7c8ed53822e2783a",
+"2026-11-30"
 ],
 "/deye/sun-sg-hp3-three-phase-hv-hybrid/": [
-"be4f9f021b1ba585",
-"2026-11-23"
+"b6c8e9dc41d03892",
+"2026-11-30"
 ],
 "/deye/sun-sg-lp1-single-phase-lv-hybrid/": [
-"44bbd758e1d2ab1e",
-"2026-11-23"
+"2715e88df293e6c0",
+"2026-11-30"
 ],
 "/deye/sun-sg-lp3-three-phase-lv-hybrid/": [
-"59966a776e3cc1a2",
-"2026-11-23"
+"1e2f62c2f09c597d",
+"2026-11-30"
 ],
 "/dji/": [
 "82f966217ac7d69b",
 "2026-11-12"
 ],
 "/dji/dji-power-stations/": [
-"d43e636c32514a89",
-"2026-11-23"
+"a2bc6ebe03d164e8",
+"2026-11-30"
 ],
 "/dmegc/": [
 "6409e54df680ad37",
@@ -3736,8 +3740,8 @@
 "2026-11-12"
 ],
 "/e3-dc/s10-s20-home-power-stations/": [
-"13ae2725fb294246",
-"2026-11-23"
+"ffc427a5ef4bafb9",
+"2026-11-30"
 ],
 "/e4mobility/": [
 "f34fea8639bce01b",
@@ -3752,8 +3756,8 @@
 "2026-11-12"
 ],
 "/easee/home-charge-charge-lite-core-max-pro/": [
-"822b4c964cf8e3d4",
-"2026-11-23"
+"560bd53c6406fa41",
+"2026-11-30"
 ],
 "/eastron/": [
 "99f7bb43c1f47fb5",
@@ -3952,12 +3956,12 @@
 "2026-11-23"
 ],
 "/ecoflow/ecoflow-devices-over-bluetooth/": [
-"978f4b6a1561f8bb",
-"2026-11-23"
+"8f8de9bc94d434a5",
+"2026-11-30"
 ],
 "/ecoflow/ecoflow-devices-via-developer-api/": [
-"39052719b56c4c1c",
-"2026-11-23"
+"fff86d63c9303ded",
+"2026-11-30"
 ],
 "/ecoflow/model/efwn511/": [
 "c5363d3fca22fbd5",
@@ -3968,16 +3972,16 @@
 "2026-11-13"
 ],
 "/ecoflow/powerocean-hybrid/": [
-"09caa0668478ed22",
-"2026-11-23"
+"932e5f2c8f5e5ebd",
+"2026-11-30"
 ],
 "/ecoflow/river-3-plus-over-usb/": [
 "531f8526e199a8a9",
 "2026-11-16"
 ],
 "/ecoflow/stream-powerstream-plug-in/": [
-"616fabe8e058ca7e",
-"2026-11-23"
+"a8b90710df35e005",
+"2026-11-30"
 ],
 "/ecoharmony/": [
 "6e5032e6886fb341",
@@ -4016,12 +4020,12 @@
 "2026-11-12"
 ],
 "/eg4/eg4-and-luxpower-inverters-local-rs485-or-cloud/": [
-"77cadf54d069559f",
-"2026-11-23"
+"85c9511859d9589a",
+"2026-11-30"
 ],
 "/eg4/eg4-inverters-via-modbus/": [
-"fb58ab3b10ec7e70",
-"2026-11-12"
+"4b3841d68e1abd81",
+"2026-11-30"
 ],
 "/eg4/eg4-web-portal/": [
 "07ff1cad586282d8",
@@ -4156,8 +4160,8 @@
 "2026-11-12"
 ],
 "/eleven-energy/eleven-energy-systems/": [
-"e930ee9a6b755a5f",
-"2026-11-16"
+"326defa8475c1a2e",
+"2026-11-30"
 ],
 "/elinta-charge/": [
 "a2d6e65293e03400",
@@ -4188,8 +4192,8 @@
 "2026-11-12"
 ],
 "/elli/elli-charger/": [
-"2d30e244f2db289d",
-"2026-11-23"
+"4c205f3ee827d898",
+"2026-11-30"
 ],
 "/elpower-s-r-l/": [
 "b732a0cde9573ae8",
@@ -4424,8 +4428,8 @@
 "2026-11-12"
 ],
 "/enphase/iq-ev-charger-2-cloud/": [
-"883c5503ec62697d",
-"2026-11-23"
+"b0fad3a165ca82be",
+"2026-11-30"
 ],
 "/enphase/iq-microinverters-with-iq-gateway/": [
 "0e9a056cc30347e6",
@@ -4636,16 +4640,16 @@
 "2026-11-12"
 ],
 "/eveus/eveus-pro/": [
-"79842f92734f6739",
-"2026-11-16"
+"8ff8251c91adcf04",
+"2026-11-30"
 ],
 "/evnex/": [
 "2c969b69c0f6ecf0",
 "2026-11-12"
 ],
 "/evnex/evnex-chargers/": [
-"dfdec2734dd39128",
-"2026-11-16"
+"e0bd462e5bb3c953",
+"2026-11-30"
 ],
 "/evsemaster/": [
 "6b94e56ca6d0b628",
@@ -4656,8 +4660,8 @@
 "2026-11-23"
 ],
 "/evsemaster/evsemaster-morec-chargers/": [
-"81879b299bfdbe5b",
-"2026-11-12"
+"3e6fa0081a8e231c",
+"2026-11-30"
 ],
 "/evsemaster/evsemaster-udp/": [
 "4ab242ab15a22a5f",
@@ -4700,12 +4704,12 @@
 "2026-11-12"
 ],
 "/felicity-solar/felicity-batteries-local/": [
-"e1fd641b7d3feaa1",
-"2026-11-23"
+"fc0395f93453358b",
+"2026-11-30"
 ],
 "/felicity-solar/felicity-inverters/": [
-"b59dcf38d97baef1",
-"2026-11-23"
+"dd71edccfca7ed73",
+"2026-11-30"
 ],
 "/felicity-solar/felicity-solar-cloud/": [
 "e7b3011a13b1e313",
@@ -4956,16 +4960,16 @@
 "2026-11-12"
 ],
 "/fox-ess/avocado-mq2200/": [
-"b69361c29575255e",
-"2026-11-23"
+"ab5d427711fe6067",
+"2026-11-30"
 ],
 "/fox-ess/h1-ac1-aio-h1-single-phase/": [
-"8a94f83859f0d900",
-"2026-11-23"
+"fb84715429dddad5",
+"2026-11-30"
 ],
 "/fox-ess/h3-h3-pro-ac3-aio-h3-three-phase/": [
-"a7be1002bf820f20",
-"2026-11-23"
+"f71e91053152f309",
+"2026-11-30"
 ],
 "/fox-ess/model/avo-22-m-ac/": [
 "613f6461f693a1b6",
@@ -5072,8 +5076,8 @@
 "2026-11-13"
 ],
 "/fox-ess/t-s-f-string-inverters/": [
-"44b3e69fd23349bc",
-"2026-11-23"
+"bc7e43294e44a9eb",
+"2026-11-30"
 ],
 "/franklinwh/": [
 "52eed464769b3083",
@@ -5132,8 +5136,8 @@
 "2026-11-23"
 ],
 "/fronius/symo-primo-gen24-hybrid/": [
-"46375ce5d728351a",
-"2026-11-23"
+"27f7ea8591396d31",
+"2026-11-30"
 ],
 "/fronius/verto-plus-hybrid/": [
 "8085a62a52f37b06",
@@ -5144,8 +5148,8 @@
 "2026-11-23"
 ],
 "/fronius/wattpilot/": [
-"e0ad14f5ef64e840",
-"2026-11-23"
+"e018005f8bca7df9",
+"2026-11-30"
 ],
 "/fsp-solar-power/": [
 "033c66f2f226c40a",
@@ -5272,8 +5276,8 @@
 "2026-11-12"
 ],
 "/go-e/go-e-charger-gemini-home-core-pro/": [
-"38a09a65a4a113f0",
-"2026-11-23"
+"72b15941a0f85712",
+"2026-11-30"
 ],
 "/golen/": [
 "caf71b2d37403266",
@@ -5364,20 +5368,20 @@
 "2026-11-12"
 ],
 "/goodwe/dt-sdt-ms-xs-dns-string-inverters/": [
-"e1a16bd9f53a55fc",
-"2026-11-23"
+"efd72775864eb4f1",
+"2026-11-30"
 ],
 "/goodwe/es-em-ems-hybrids/": [
-"529a584caa9ea984",
-"2026-11-23"
+"e8797ec009d51d5f",
+"2026-11-30"
 ],
 "/goodwe/et-eh-bt-bh-etc-hybrids/": [
-"dd2f18bb40b2db26",
-"2026-11-23"
+"847c6371b6fbbab9",
+"2026-11-30"
 ],
 "/goodwe/hca-wallboxes/": [
-"5c2947c8d8598815",
-"2026-11-23"
+"592c527dd45b1b24",
+"2026-11-30"
 ],
 "/goodwe/model/gw100k-gt/": [
 "c3462c8c4c5f9dc1",
@@ -5588,8 +5592,8 @@
 "2026-11-12"
 ],
 "/grizzl-e/grizzl-e/": [
-"765e2c5d9da122b4",
-"2026-11-12"
+"4924334fb46e3a07",
+"2026-11-30"
 ],
 "/grizzl-e/mini-connect/": [
 "67621f47df1eb77d",
@@ -5600,8 +5604,8 @@
 "2026-11-12"
 ],
 "/growatt/min-mod-mid-mic-string-inverters/": [
-"20124f7e414251c6",
-"2026-11-23"
+"f6e831eaab602bec",
+"2026-11-30"
 ],
 "/growatt/model/1000-s/": [
 "a3967adeebadda04",
@@ -5764,12 +5768,12 @@
 "2026-11-13"
 ],
 "/growatt/sph-spa-mod-xh-min-xh-hybrids/": [
-"ec33c9f9d5c29127",
-"2026-11-23"
+"bf3cb7481dc5583e",
+"2026-11-30"
 ],
 "/growatt/thor-ev-charger/": [
-"4a37de5c80002b40",
-"2026-11-23"
+"8e596a3fc296420e",
+"2026-11-30"
 ],
 "/gsstes/": [
 "894527ba51436ebd",
@@ -5796,8 +5800,8 @@
 "2026-11-12"
 ],
 "/hager/hagerflow-energy-manager/": [
-"476a781626bbf69a",
-"2026-11-23"
+"82027c42b55c8182",
+"2026-11-30"
 ],
 "/hager/witty-one/": [
 "877499179260c43c",
@@ -6484,8 +6488,8 @@
 "2026-11-12"
 ],
 "/huawei/luna2000-batteries/": [
-"ce3c6cf5375cf2ef",
-"2026-11-23"
+"422865feb12d3044",
+"2026-11-30"
 ],
 "/huawei/model/100ktl-m1/": [
 "9a5e7b9a90aa0728",
@@ -6520,8 +6524,8 @@
 "2026-11-12"
 ],
 "/huawei/sun2000-inverters-string-and-hybrid/": [
-"72c3fdaf86b6156c",
-"2026-11-23"
+"2df73c0cdfe95454",
+"2026-11-30"
 ],
 "/huayu/": [
 "38760ba1952e2726",
@@ -6860,8 +6864,8 @@
 "2026-11-12"
 ],
 "/hyxipower/hyxi-cloud/": [
-"edfefe0597c0745b",
-"2026-11-23"
+"5631d1c985f75728",
+"2026-11-30"
 ],
 "/iammeter/": [
 "653eb3218ab856ee",
@@ -8000,8 +8004,8 @@
 "2026-11-12"
 ],
 "/keba/kecontact-p30-p40/": [
-"cacffb38ec63c7ef",
-"2026-11-16"
+"e5a2db645884472e",
+"2026-11-30"
 ],
 "/kehua/": [
 "f216ccb651d41913",
@@ -8184,8 +8188,8 @@
 "2026-11-12"
 ],
 "/kstar/inverters-with-a-solarman-wi-fi-lan-logger-stick/": [
-"6470806eab5aeec4",
-"2026-11-23"
+"6d6ab110acb9cab5",
+"2026-11-30"
 ],
 "/kstar/model/10kt-m1/": [
 "437b2c9b21c468dc",
@@ -8908,12 +8912,12 @@
 "2026-11-12"
 ],
 "/luxpower/eg4-and-luxpower-inverters-local-rs485-or-cloud/": [
-"77edc1ed165b46c7",
-"2026-11-23"
+"28a72adb598516dc",
+"2026-11-30"
 ],
 "/luxpower/luxcloud-api/": [
-"013e547b2a0f25ee",
-"2026-11-23"
+"f83fe578c54c00be",
+"2026-11-30"
 ],
 "/luxpower/luxpower-inverters-via-dongle/": [
 "5c68b62df5dcf369",
@@ -9036,12 +9040,12 @@
 "2026-11-12"
 ],
 "/marstek/jupiter-micro-inverters/": [
-"4a41ee29f603b1b9",
-"2026-11-23"
+"f91441b369111204",
+"2026-11-30"
 ],
 "/marstek/venus-plug-in-battery/": [
-"240bc67cfd0b27d9",
-"2026-11-23"
+"60023f5601cdac56",
+"2026-11-30"
 ],
 "/maschinenfabrik-reinhausen-gmbh/": [
 "aeae0d960e46c686",
@@ -9078,6 +9082,14 @@
 "/masterpower/": [
 "0e823bb8a3a61bf2",
 "2026-11-12"
+],
+"/matismart/": [
+"9d96e45e7ce80286",
+"2026-11-30"
+],
+"/matismart/mpm4000/": [
+"f94eb66a898c906c",
+"2026-11-30"
 ],
 "/maxhub/": [
 "ce12b233361cccca",
@@ -9336,8 +9348,8 @@
 "2026-11-12"
 ],
 "/mennekes/amtron-4business/": [
-"6bfa1d8d629e4e98",
-"2026-11-23"
+"e5359398cbfe823c",
+"2026-11-30"
 ],
 "/mennekes/amtron-4you-300/": [
 "d1e8bcfb0719d7fe",
@@ -9612,8 +9624,8 @@
 "2026-11-12"
 ],
 "/monta/chargers-on-monta/": [
-"1cb68f8ab038437c",
-"2026-11-23"
+"0a85605850946c59",
+"2026-11-30"
 ],
 "/motoma/": [
 "ed7b34d79beaab98",
@@ -9728,8 +9740,8 @@
 "2026-11-13"
 ],
 "/must/must-off-grid-hybrid-inverters/": [
-"54867708ce074b28",
-"2026-11-16"
+"eb748ba2f59d3c6c",
+"2026-11-30"
 ],
 "/my-pv/": [
 "d32dcf1a1d20f61c",
@@ -9856,8 +9868,8 @@
 "2026-11-12"
 ],
 "/nextenergy/nextenergy-battery/": [
-"878baba1d55159ef",
-"2026-11-23"
+"6ba631260c722123",
+"2026-11-30"
 ],
 "/ngen/": [
 "f2ddefb2acbb05e4",
@@ -9980,8 +9992,8 @@
 "2026-11-13"
 ],
 "/omnik/omnik-inverters/": [
-"c9fa99c7a679ddc8",
-"2026-11-23"
+"ef3cf4e4cbbd692c",
+"2026-11-30"
 ],
 "/omnik/omnik-trannergy-inverters/": [
 "ce28c1d49f448047",
@@ -10196,8 +10208,8 @@
 "2026-11-12"
 ],
 "/oukitel/oukitel-power-stations/": [
-"58125927f520f44a",
-"2026-11-23"
+"683ab6d0de2ff135",
+"2026-11-30"
 ],
 "/p1monitor/": [
 "d18a5765a12c2192",
@@ -10960,8 +10972,8 @@
 "2026-11-13"
 ],
 "/pylontech/pylontech-bms/": [
-"e39b9f7972d28606",
-"2026-11-12"
+"f6530dda3487edfa",
+"2026-11-30"
 ],
 "/pytes/": [
 "301319a0082837f8",
@@ -11104,8 +11116,8 @@
 "2026-11-12"
 ],
 "/q-cells/solax-gen2-gen5-hybrids-ac-retrofit-x1-x3-string/": [
-"3c1b3a459c900542",
-"2026-11-23"
+"a94bd783346008a4",
+"2026-11-30"
 ],
 "/raedian/": [
 "39da20fcc752af2b",
@@ -11156,8 +11168,8 @@
 "2026-11-12"
 ],
 "/rct-power/power-inverter-power-storage/": [
-"10315b50480c339a",
-"2026-11-23"
+"93e7bf1b9bad96df",
+"2026-11-30"
 ],
 "/reco/": [
 "a12fc032eaf5eb3c",
@@ -11432,8 +11444,8 @@
 "2026-11-12"
 ],
 "/renogy/renogy-devices-over-ble/": [
-"ea39fef23fc225b1",
-"2026-11-23"
+"f531185bab8bf9e7",
+"2026-11-30"
 ],
 "/renon-power/": [
 "f813760519a0e982",
@@ -11500,8 +11512,8 @@
 "2026-11-12"
 ],
 "/saj/h1-h2-hs2-hs3-hs5-as-hybrids/": [
-"f7cfe8c2edba5785",
-"2026-11-16"
+"2235161084e70d18",
+"2026-11-30"
 ],
 "/saj/h1-series-hybrid-solar-inverter/": [
 "f5b299db098755ce",
@@ -11560,8 +11572,8 @@
 "2026-11-13"
 ],
 "/saj/r5-r6-suntrio-sununo-string-inverters/": [
-"2a83e40db77ec263",
-"2026-11-23"
+"8dc288a0d303f786",
+"2026-11-30"
 ],
 "/saj/r5-series-solar-inverter/": [
 "33f5667d08aaf9e3",
@@ -11600,8 +11612,8 @@
 "2026-11-13"
 ],
 "/sax-power/sax-batteries/": [
-"808345d7ca8e5e04",
-"2026-11-16"
+"c0ce6f073cb06740",
+"2026-11-30"
 ],
 "/sax-power/sax-power-home-plus/": [
 "64c3f893bb52569f",
@@ -11768,8 +11780,8 @@
 "2026-11-12"
 ],
 "/senec/senec-home-v2-v3-v4-p4/": [
-"553c2893796fba0f",
-"2026-11-23"
+"73ecacf96a7e84d1",
+"2026-11-30"
 ],
 "/senec/wallbox-pro-s/": [
 "123e160e47b3d300",
@@ -12032,16 +12044,16 @@
 "2026-11-12"
 ],
 "/sigenergy/sigen-pv-pv-max/": [
-"b5c7abcdd18b529e",
-"2026-11-23"
+"ce308fe4f4b5b62b",
+"2026-11-30"
 ],
 "/sigenergy/sigenstor-ec/": [
 "d54f1fa69d99b00c",
 "2026-11-12"
 ],
 "/sigenergy/sigenstor-sigen-hybrid/": [
-"423fc7e9682ef959",
-"2026-11-23"
+"815ecf728ac5aaf5",
+"2026-11-30"
 ],
 "/silla/": [
 "98e26bb75e3b6952",
@@ -12712,24 +12724,24 @@
 "2026-11-13"
 ],
 "/sma/sunny-boy-storage/": [
-"1973dc362fc07452",
-"2026-11-23"
+"1a20b78f39565079",
+"2026-11-30"
 ],
 "/sma/sunny-boy/": [
-"729f96631c34c01c",
-"2026-11-23"
+"a426c50386222fd2",
+"2026-11-30"
 ],
 "/sma/sunny-home-manager-2-0/": [
 "cafdc271b6f4a80d",
 "2026-11-12"
 ],
 "/sma/sunny-island/": [
-"c776f7aa35453c05",
-"2026-11-23"
+"d0e32873efe367f0",
+"2026-11-30"
 ],
 "/sma/sunny-tripower-incl-smart-energy-x/": [
-"a8f732f5351d1ce3",
-"2026-11-23"
+"9a471634f0de9aa3",
+"2026-11-30"
 ],
 "/sma/webbox/": [
 "38e9ec00ae99264d",
@@ -12740,8 +12752,8 @@
 "2026-11-12"
 ],
 "/smappee/smappee-ev-chargers/": [
-"a94bdf3e74b276f7",
-"2026-11-23"
+"51d0d27330b11b8e",
+"2026-11-30"
 ],
 "/smartevse/": [
 "4d47cb4a49d356d3",
@@ -12904,12 +12916,12 @@
 "2026-11-12"
 ],
 "/sofar/hyd-hybrids/": [
-"68695cc39e74e482",
-"2026-11-23"
+"674b2854fbde2b36",
+"2026-11-30"
 ],
 "/sofar/ktlx-tl-string-inverters/": [
-"29db3b423226a7eb",
-"2026-11-23"
+"15992df803f3985a",
+"2026-11-30"
 ],
 "/sofar/model/me-10ktl-3ph/": [
 "b08d559b7e8ecb4f",
@@ -12940,8 +12952,8 @@
 "2026-11-13"
 ],
 "/sofar/powerall-esi-ebi-all-in-one/": [
-"14bbd6c01d898d66",
-"2026-11-23"
+"c7b5b277b89f4c32",
+"2026-11-30"
 ],
 "/solakon/": [
 "d84db3aabf4e6c9c",
@@ -13004,16 +13016,16 @@
 "2026-11-12"
 ],
 "/solaredge/ev-chargers/": [
-"59d1eb90b3cb3b79",
-"2026-11-23"
+"f882c47f9cd23dc9",
+"2026-11-30"
 ],
 "/solaredge/hd-wave-se-nx-string-inverters/": [
-"e0db6edbc535d9f8",
-"2026-11-23"
+"ee4aeb0111e6eb28",
+"2026-11-30"
 ],
 "/solaredge/home-hub-storedge-hybrids/": [
-"b0eb5df1629f3e02",
-"2026-11-23"
+"775fdaad577387f4",
+"2026-11-30"
 ],
 "/solaredge/model/pcs050/": [
 "c294f797ee7b52f5",
@@ -13056,8 +13068,8 @@
 "2026-11-13"
 ],
 "/solarmax/solarmax-inverters-maxcomm/": [
-"bf45278b94a45186",
-"2026-11-12"
+"43e298cbdfb3112e",
+"2026-11-30"
 ],
 "/solarmax/solarmax-smt/": [
 "99f3a805d55cb8a7",
@@ -13160,352 +13172,356 @@
 "2026-11-16"
 ],
 "/solax/": [
-"3ec8dae3f3ec5637",
-"2026-11-12"
+"3dea3cee8967ddf0",
+"2026-11-30"
 ],
 "/solax/model/aelio-p50b100/": [
-"3286525c59ca34f7",
-"2026-11-13"
+"f6c23cf9bc79214b",
+"2026-11-30"
 ],
 "/solax/model/ori-pcs-215k/": [
-"3010dcbed7fd6e2c",
-"2026-11-13"
+"c161cd2b98ac5bf8",
+"2026-11-30"
 ],
 "/solax/model/x1-0-6-s-d-l/": [
-"6ec2cce91e9e22b1",
-"2026-11-13"
+"1af48749341041be",
+"2026-11-30"
 ],
 "/solax/model/x1-0-6-s-n-l/": [
-"bbd52db4eaf07596",
-"2026-11-13"
+"cf36db4563b26d82",
+"2026-11-30"
 ],
 "/solax/model/x1-0-7-s-d-l/": [
-"9ac284d8ba34358d",
-"2026-11-13"
+"240fe5b2a5ef9ca1",
+"2026-11-30"
 ],
 "/solax/model/x1-0-7-s-n-l/": [
-"fce9938ec2e8981b",
-"2026-11-13"
+"9b4a44e6b9c2b04e",
+"2026-11-30"
 ],
 "/solax/model/x1-1-1-s-d-l/": [
-"4ee61638931f2f69",
-"2026-11-13"
+"709046db3a5ac09b",
+"2026-11-30"
 ],
 "/solax/model/x1-1-1-s-n-l/": [
-"822cdbbb7c7f6c0e",
-"2026-11-13"
+"715d51d502c5c738",
+"2026-11-30"
 ],
 "/solax/model/x1-1-5-s-d-l/": [
-"83cc6bd2e789d5a9",
-"2026-11-13"
+"82defaa5e8eb747e",
+"2026-11-30"
 ],
 "/solax/model/x1-1-5-s-n-l/": [
-"830d0f9efaf06193",
-"2026-11-13"
+"5d3e597e68c4b208",
+"2026-11-30"
 ],
 "/solax/model/x1-2-0-s-d-l/": [
-"e364a43387649cbb",
-"2026-11-13"
+"72262c79a13c51a1",
+"2026-11-30"
 ],
 "/solax/model/x1-2-0-s-n-l/": [
-"53a12559897a1ca3",
-"2026-11-13"
+"79f9fd6d27717328",
+"2026-11-30"
 ],
 "/solax/model/x1-2-5k-s-d-l/": [
-"c2159dbbd9ca8dbf",
-"2026-11-13"
+"909c1279e236b416",
+"2026-11-30"
 ],
 "/solax/model/x1-2-5k-s-n-l/": [
-"51f1d3285bf52b62",
-"2026-11-13"
+"84c041913be374f9",
+"2026-11-30"
 ],
 "/solax/model/x1-3-3k-s-d-l/": [
-"094d396acdbcc25b",
-"2026-11-13"
+"3c983d5b8e29ff13",
+"2026-11-30"
 ],
 "/solax/model/x1-3-3k-s-n-l/": [
-"b228487c93415f55",
-"2026-11-13"
+"3ba716b5bef3f93b",
+"2026-11-30"
 ],
 "/solax/model/x1-3-6k-s-d-l/": [
-"5c8d8070b9095971",
-"2026-11-13"
+"600101400b306e78",
+"2026-11-30"
 ],
 "/solax/model/x1-3-6k-s-n-l/": [
-"0e7594fe5e4883b8",
-"2026-11-13"
+"5ce837956fffb056",
+"2026-11-30"
 ],
 "/solax/model/x1-3k-s-d-l/": [
-"e57bd8aa906185ad",
-"2026-11-13"
+"5ef6c4e05c2aaec8",
+"2026-11-30"
 ],
 "/solax/model/x1-3k-s-n-l/": [
-"566d4354e202a404",
-"2026-11-13"
+"a8fbfbfccad6c7b1",
+"2026-11-30"
 ],
 "/solax/model/x1-4-6k-t-d-l/": [
-"da331d5ab8c75582",
-"2026-11-13"
+"e1ce3562c8052b53",
+"2026-11-30"
 ],
 "/solax/model/x1-4-6k-t-n-l/": [
-"0a6c90f289520a66",
-"2026-11-13"
+"211ea9b6e5e193ca",
+"2026-11-30"
 ],
 "/solax/model/x1-5-0k-t-d-l/": [
-"26ba29101e2d18d7",
-"2026-11-13"
+"cdf0dc5a5406890a",
+"2026-11-30"
 ],
 "/solax/model/x1-5-0k-t-n-l/": [
-"753627b2df3a6093",
-"2026-11-13"
+"d8b8473b22ddfb9d",
+"2026-11-30"
 ],
 "/solax/model/x1-5-5k-t-d-l/": [
-"f8ca6837557a9e4d",
-"2026-11-13"
+"3549b5221c823141",
+"2026-11-30"
 ],
 "/solax/model/x1-5-5k-t-n-l/": [
-"a78453fa98e3c9dd",
-"2026-11-13"
+"f0a1fabd4d499eea",
+"2026-11-30"
 ],
 "/solax/model/x1-6k-t-d-l/": [
-"a213339d371e241f",
-"2026-11-13"
+"5a80d069fbe64317",
+"2026-11-30"
 ],
 "/solax/model/x1-6k-t-n-l/": [
-"5cd57008bb001deb",
-"2026-11-13"
+"a0dbb942a832a449",
+"2026-11-30"
 ],
 "/solax/model/x3-10-0-t-d/": [
-"986987a8580070c0",
-"2026-11-13"
+"5fcaad126794aaae",
+"2026-11-30"
 ],
 "/solax/model/x3-10-0p-t-d/": [
-"36f39e7237368f71",
-"2026-11-13"
+"073f511278295f32",
+"2026-11-30"
 ],
 "/solax/model/x3-12-0p-t-d/": [
-"45c39e450843065c",
-"2026-11-13"
+"4e5ba902c5bc98ce",
+"2026-11-30"
 ],
 "/solax/model/x3-15-0p-t-d/": [
-"bf3a45f1febd37c4",
-"2026-11-13"
+"8cedd177378b6a25",
+"2026-11-30"
 ],
 "/solax/model/x3-15-0p-t-n/": [
-"8de3d4a5934ca6de",
-"2026-11-13"
+"7829698e38767fe7",
+"2026-11-30"
 ],
 "/solax/model/x3-4-0-t-d/": [
-"7c1b2f9d7e4c8fbd",
-"2026-11-13"
+"1b09af7d0dc1ff48",
+"2026-11-30"
 ],
 "/solax/model/x3-5-0-t-d/": [
-"235fbafcba4dba81",
-"2026-11-13"
+"80dbf4f905c0cd30",
+"2026-11-30"
 ],
 "/solax/model/x3-6-0-t-d/": [
-"0641c26f8c379c8d",
-"2026-11-13"
+"1f8a37ff174f2f93",
+"2026-11-30"
 ],
 "/solax/model/x3-7-0-t-d/": [
-"cd9e014604f9414d",
-"2026-11-13"
+"e1f159db8b93f568",
+"2026-11-30"
 ],
 "/solax/model/x3-8-0-t-d/": [
-"6c2efdc36b697ab7",
-"2026-11-13"
+"d41f994df691d326",
+"2026-11-30"
 ],
 "/solax/model/x3-8-0p-t-d/": [
-"9f88ee06373411a5",
-"2026-11-13"
+"b4615a1e9d6715ef",
+"2026-11-30"
 ],
 "/solax/model/x3-9-0-t-d/": [
-"7372d402cde0db3f",
-"2026-11-13"
+"071106c7bcbf650a",
+"2026-11-30"
 ],
 "/solax/model/x3-aelio-49-9k-p/": [
-"38bc50d1f8cc46d1",
-"2026-11-13"
+"0bb7dbd03f902772",
+"2026-11-30"
 ],
 "/solax/model/x3-aelio-49-9k/": [
-"b65b4d0c16cdb851",
-"2026-11-13"
+"d39a85ed186acc60",
+"2026-11-30"
 ],
 "/solax/model/x3-aelio-50k/": [
-"22c94ff676204393",
-"2026-11-13"
+"cc7eb3eede9df6c5",
+"2026-11-30"
 ],
 "/solax/model/x3-aelio-60k/": [
-"8572a73ab4719b01",
-"2026-11-13"
+"6fee037f31ece51b",
+"2026-11-30"
 ],
 "/solax/model/x3-aelio-61k/": [
-"9f716a1420b4436d",
-"2026-11-13"
+"9e0a9fafaaa1f114",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-100k/": [
-"29131b87a1bd3a93",
-"2026-11-13"
+"6655581c25a3dd03",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-110k/": [
-"d90f67c8fa364e32",
-"2026-11-13"
+"d4d5589f9e95be20",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-120k/": [
-"7ae008e72e6c665a",
-"2026-11-13"
+"94c5d149701d7474",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-125k/": [
-"b04cfa2d9569f528",
-"2026-11-13"
+"b81033580133fd13",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-136k-mv/": [
-"2c276336c72e1035",
-"2026-11-13"
+"bace057ac81430d9",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-150k-mv/": [
-"c0f1e5ff2ed60d83",
-"2026-11-13"
+"ab39c14feff73157",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-150k-p/": [
-"9fde6c10c72a7ef3",
-"2026-11-13"
+"a7db3348227d8e19",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-75k/": [
-"3c14bb5237726c1e",
-"2026-11-13"
+"26cee2dc1ed32536",
+"2026-11-30"
 ],
 "/solax/model/x3-fth-80k/": [
-"21bb76e45cac1dfe",
-"2026-11-13"
+"a459dc88849f6cda",
+"2026-11-30"
 ],
 "/solax/model/x3-grd-300k-hv/": [
-"93b32043e923be93",
-"2026-11-13"
+"1bcefd3b8204d4ce",
+"2026-11-30"
 ],
 "/solax/model/x3-grd-320k-hv/": [
-"dae6a688c0a7a248",
-"2026-11-13"
+"bef6b86789150b9f",
+"2026-11-30"
 ],
 "/solax/model/x3-grd-333k-hv/": [
-"5ec4a32d3ad0027b",
-"2026-11-13"
+"9b055b9d4f8ae44b",
+"2026-11-30"
 ],
 "/solax/model/x3-grd-350k-hv/": [
-"5bd2e38eedf5322a",
-"2026-11-13"
+"417c093c1bb98f68",
+"2026-11-30"
 ],
 "/solax/model/x3-max-20k-tl/": [
-"1adf5b526fb80ee2",
-"2026-11-13"
+"12a8513e48e92aab",
+"2026-11-30"
 ],
 "/solax/model/x3-max-25k-tl/": [
-"1acb9d3a0d0c1c23",
-"2026-11-13"
+"d534df78fd528b83",
+"2026-11-30"
 ],
 "/solax/model/x3-max-30k-tl/": [
-"dc9b9544de6e5db3",
-"2026-11-13"
+"754f22a0b8190ec3",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-20k-g2-lv/": [
-"e2f4c8d3f50ed05f",
-"2026-11-13"
+"ca290e4f15da20ad",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-25k-g2-lv/": [
-"2e241a4368b327bf",
-"2026-11-13"
+"6f6c17f98f45e8d1",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-30k-g2-lv/": [
-"4adbfd611dd426a6",
-"2026-11-13"
+"a6e4d89c7b5c451b",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-35k-g2-lv/": [
-"0d2f669a2247c21f",
-"2026-11-13"
+"290db0f85df2d63b",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-40k-g2/": [
-"f23dce745c35a419",
-"2026-11-13"
+"792d923b8067d87e",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-50k-g2/": [
-"93c8bcc398154206",
-"2026-11-13"
+"f9b83463754d7456",
+"2026-11-30"
 ],
 "/solax/model/x3-mga-60k-g2/": [
-"16fbea8f127eb2b0",
-"2026-11-13"
+"917ab2d29de04925",
+"2026-11-30"
 ],
 "/solax/model/x3-neo-10k-lv/": [
-"78a0cab71104d3f4",
-"2026-11-13"
+"84ba352c78e77df1",
+"2026-11-30"
 ],
 "/solax/model/x3-neo-12k-lv/": [
-"36fb3dc98e5517de",
-"2026-11-13"
+"f000dd4d577323ff",
+"2026-11-30"
 ],
 "/solax/model/x3-neo-15k-lv/": [
-"762f9d97614214c1",
-"2026-11-13"
+"b6a39508d3e6e93b",
+"2026-11-30"
 ],
 "/solax/model/x3-neo-5k-lv/": [
-"a7ae5752995fda62",
-"2026-11-13"
+"7391b20ca32a0618",
+"2026-11-30"
 ],
 "/solax/model/x3-neo-8k-lv/": [
-"955a48122c3e43e4",
-"2026-11-13"
+"23b9b090ce1bd402",
+"2026-11-30"
 ],
 "/solax/model/x3-trene-100k/": [
-"318539c046f631c7",
-"2026-11-13"
+"653004799ce9564b",
+"2026-11-30"
 ],
 "/solax/model/x3-trene-124-9k/": [
-"25f9b0b5d5f3512b",
-"2026-11-13"
+"086e7dffb24b4849",
+"2026-11-30"
 ],
 "/solax/model/x3-trene-125k/": [
-"2e65820f4a9e39c9",
-"2026-11-13"
+"112beb2195595902",
+"2026-11-30"
 ],
 "/solax/model/x3-trene-79-9k/": [
-"10eddc82e8c759e4",
-"2026-11-13"
+"66ffde23c83493ec",
+"2026-11-30"
 ],
 "/solax/model/x3-trene-99-9k/": [
-"42808dafb260042b",
-"2026-11-13"
+"104120328501723c",
+"2026-11-30"
 ],
 "/solax/q-volt-hyb-q-cells-edition/": [
-"ab22dca47985b3b5",
-"2026-11-23"
+"fde74cd1d30abc83",
+"2026-11-30"
 ],
 "/solax/x1-micro-inverters/": [
 "8719749b4ff6e6ce",
 "2026-11-16"
 ],
 "/solax/x1-x3-fit-and-ac-retrofit/": [
-"1fa83e72db590d85",
-"2026-11-23"
+"53f3126a962cd297",
+"2026-11-30"
 ],
 "/solax/x1-x3-hac-and-x3-evc-wallboxes/": [
 "1242d948e3bf21ce",
 "2026-11-16"
 ],
 "/solax/x1-x3-hybrid-g3-g4/": [
-"c43d336e4d846a90",
-"2026-11-23"
+"8a7269e73f715ece",
+"2026-11-30"
 ],
 "/solax/x1-x3-ies/": [
-"b466b1b37d4ba95e",
-"2026-11-23"
+"b80c172b1aae2e6e",
+"2026-11-30"
 ],
 "/solax/x1-x3-string-inverters-boost-mini-smart-pro-mic/": [
-"fb6e84961d7f2aa0",
-"2026-11-23"
+"d6de0c716c3072fc",
+"2026-11-30"
+],
+"/solax/x3-hybrid-g2/": [
+"8ec5ee3cac28150d",
+"2026-11-30"
 ],
 "/solax/x3-ultra/": [
-"8726379ca25128da",
-"2026-11-23"
+"d71a0ccecba74882",
+"2026-11-30"
 ],
 "/solenso/": [
 "c90821ef1ce8e66a",
@@ -13860,8 +13876,8 @@
 "2026-11-13"
 ],
 "/solinteg/solax-gen2-gen5-hybrids-ac-retrofit-x1-x3-string/": [
-"a969788da8759f25",
-"2026-11-23"
+"8c4dcb7ddafac83a",
+"2026-11-30"
 ],
 "/solis/": [
 "d552628e94895dc8",
@@ -13872,12 +13888,12 @@
 "2026-11-13"
 ],
 "/solis/rhi-s5-eh-s6-eh-hybrids/": [
-"4d971c228afa26df",
-"2026-11-23"
+"a1b213035c29afde",
+"2026-11-30"
 ],
 "/solis/s5-s6-gr-and-solis-string-inverters/": [
-"d3c7d7f22f067b1c",
-"2026-11-23"
+"3b7e0aedaffbdf33",
+"2026-11-30"
 ],
 "/solis/solis-hybrid-inverter-rhi-series/": [
 "79114ddaaef4bb42",
@@ -14272,8 +14288,8 @@
 "2026-11-13"
 ],
 "/solplanet/solplanet-inverters/": [
-"7e5b32c380fec9fe",
-"2026-11-12"
+"b469211e6721c712",
+"2026-11-30"
 ],
 "/solpulsen/": [
 "e996fba97e68efd8",
@@ -14572,8 +14588,8 @@
 "2026-11-12"
 ],
 "/sunenergyxt/sunenergyxt-sunlit-batteries/": [
-"0e8d84eff730e9a2",
-"2026-11-23"
+"9f6bca483b2c08eb",
+"2026-11-30"
 ],
 "/sunflower-solar/": [
 "95c887ee64aac96b",
@@ -14652,12 +14668,12 @@
 "2026-11-13"
 ],
 "/sungrow/sg-string-inverters/": [
-"492041e9d88802ef",
-"2026-11-23"
+"7ae5575a395f8a75",
+"2026-11-30"
 ],
 "/sungrow/sh-hybrid-inverters/": [
-"480f5a26f2722cf9",
-"2026-11-23"
+"70fa321af69a0ea8",
+"2026-11-30"
 ],
 "/sunmaster/": [
 "ebb2ea7c4e438732",
@@ -14708,12 +14724,12 @@
 "2026-11-12"
 ],
 "/sunsynk/hybrid-inverters-on-sunsynk-cloud/": [
-"ed2b7eb65a621fc4",
-"2026-11-23"
+"6239e34a1a02abe4",
+"2026-11-30"
 ],
 "/sunsynk/inverters-with-a-solarman-wi-fi-lan-logger-stick/": [
-"980968586eaf2a97",
-"2026-11-23"
+"bea5190c7c4cf108",
+"2026-11-30"
 ],
 "/sunsynk/micro-inverter/": [
 "a5c4c2a5da42decf",
@@ -15444,8 +15460,8 @@
 "2026-11-12"
 ],
 "/tesla/powerwall-gateway-or-cloud/": [
-"7e949de7a5d7433c",
-"2026-11-23"
+"f2d50a5b3686bf61",
+"2026-11-30"
 ],
 "/tesla/powerwall-pypowerwall-server/": [
 "4525bbf543eadf48",
@@ -15476,8 +15492,8 @@
 "2026-11-12"
 ],
 "/tibber/pulse-ir-bridge-local/": [
-"ff4863989ee05abc",
-"2026-11-12"
+"f56638b49622fa54",
+"2026-11-30"
 ],
 "/tibber/pulse/": [
 "ae9699dd0f439099",
@@ -15508,8 +15524,8 @@
 "2026-11-12"
 ],
 "/tinkerforge/warp-charger/": [
-"f49b35376db21341",
-"2026-11-12"
+"4e5429653511dd47",
+"2026-11-30"
 ],
 "/tinkerforge/warp1-pro/": [
 "369e902555974c4b",
@@ -15904,8 +15920,8 @@
 "2026-11-12"
 ],
 "/v2c/v2c-cloud/": [
-"666adfd4ec64c66b",
-"2026-11-23"
+"62c85e8ba1cbffe4",
+"2026-11-30"
 ],
 "/v2c/v2c/": [
 "370323f1c1e00d08",
@@ -16156,8 +16172,8 @@
 "2026-11-12"
 ],
 "/victron-energy/multiplus-multiplus-ii-quattro-easysolar-ess/": [
-"15e5d3ced38a4a17",
-"2026-11-23"
+"0ea74d45b4a273e3",
+"2026-11-30"
 ],
 "/victron-energy/victron-ble/": [
 "68162fbd8d828391",
@@ -16292,16 +16308,16 @@
 "2026-11-12"
 ],
 "/voltronic-power/axpert-inverters/": [
-"5d4dd6011f6af9bb",
-"2026-11-12"
+"a32f611d4a7cde7b",
+"2026-11-30"
 ],
 "/voltronic-power/inverters-on-dess-monitor/": [
-"ab5047cdc3556320",
-"2026-11-23"
+"693978a2aff79aed",
+"2026-11-30"
 ],
 "/voltronic-power/inverters-on-dessmonitor/": [
-"00a572c293e9bbed",
-"2026-11-23"
+"e9907164f7fb6d54",
+"2026-11-30"
 ],
 "/voltronic-vision/": [
 "46472951a99a8c9a",
@@ -16416,8 +16432,8 @@
 "2026-11-12"
 ],
 "/wallbox/wallbox-chargers-via-ble-gateway/": [
-"13b186ebf29b762e",
-"2026-11-23"
+"886e78580028a10b",
+"2026-11-30"
 ],
 "/wallbox/wallbox/": [
 "b061e01758676ea0",
@@ -16650,6 +16666,14 @@
 "/western-co-s-r-l/": [
 "2de6b18b28ff54d2",
 "2026-11-12"
+],
+"/whatwatt/": [
+"1e985f5cc16513d5",
+"2026-11-30"
+],
+"/whatwatt/go/": [
+"ff0fe6ad34c80063",
+"2026-11-30"
 ],
 "/whes/": [
 "318facdf8fce1041",
@@ -17284,8 +17308,8 @@
 "2026-11-12"
 ],
 "/zendure/solarflow-hyper-aio/": [
-"0baa06fcb33fd380",
-"2026-11-23"
+"9e56656b6a4f4c61",
+"2026-11-30"
 ],
 "/zerova-technologies/": [
 "e0dffb57a7df134a",

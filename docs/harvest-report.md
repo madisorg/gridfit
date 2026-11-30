@@ -1,35 +1,41 @@
 # Datasheet harvest
 
-*2026-11-23. Written by `tools/specs/harvest.py`; recipes in `tools/specs/harvest.yaml`, the manifest in `data/specs/harvest.json` (+ `harvest-edge.json` from madis-pc). Drafts: `data/specs/_drafts/<brand>.yaml` - unreviewed, never read by the site.*
+*2026-11-30. Written by `tools/specs/harvest.py`; recipes in `tools/specs/harvest.yaml`, the manifest in `data/specs/harvest.json` (+ `harvest-edge.json` from madis-pc). Drafts: `data/specs/_drafts/<brand>.yaml` - unreviewed, never read by the site.*
 
 ## Sheets per maker
 
 | maker | route | run | listed | datasheets | in cache | new this run | changed | listed, not fetched (robots) | failed | table not read | register models a sheet covers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Deye | http | 2026-11-23 | 352 | 37 | 37 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Fox ESS | http | 2026-11-23 | 369 | 65 | 111 | 7 | 0 | 0 | 0 | 4 | 0 / 0 |
-| GoodWe | http | 2026-11-23 | 13 | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Growatt | http | 2026-11-23 | 462 | 357 | 0 | 0 | 0 | 357 | 0 | 0 | 0 / 0 |
-| Hoymiles | http | 2026-11-23 | 1067 | 143 | 0 | 0 | 0 | 143 | 0 | 0 | 0 / 0 |
-| Sofar | http | 2026-11-23 | 47 | 47 | 47 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Solis | http | 2026-11-23 | - | - | 0 | - | - | - | **route failed**: RuntimeError: navbar API HTTP 500 | - | - |
-| Sungrow | http | 2026-11-23 | 52 | 52 | 53 | 1 | 0 | 0 | 0 | 1 | 0 / 0 |
+| Deye | http | 2026-11-30 | 353 | 36 | 37 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Fox ESS | http | 2026-11-30 | 371 | 66 | 119 | 8 | 0 | 0 | 0 | 4 | 0 / 0 |
+| GoodWe | http | 2026-11-30 | 13 | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Growatt | http | 2026-11-30 | 474 | 367 | 0 | 0 | 0 | 367 | 0 | 0 | 0 / 0 |
+| Hoymiles | http | 2026-11-30 | 1098 | 150 | 0 | 0 | 0 | 150 | 0 | 0 | 0 / 0 |
+| Sofar | http | 2026-11-30 | 47 | 47 | 47 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Solis | http | 2026-11-30 | - | - | 0 | - | - | - | **route failed**: RuntimeError: navbar API HTTP 500 | - | - |
+| Sungrow | http | 2026-11-30 | 57 | 57 | 59 | 6 | 0 | 0 | 0 | 6 | 0 / 0 |
 | Kostal | edge | 2026-11-01 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 / 119 |
 | SMA | edge | 2026-11-01 | 47 | 45 | 45 | 45 | 0 | 0 | 0 | 40 | 30 / 184 |
 | SolaX | edge | 2026-11-01 | 9 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 / 605 |
 
 "register models a sheet covers": models of that maker in the register snapshot (`web/.data/registers.json`) whose code matches a model column of any harvested sheet - what the drafts could give the site once reviewed. The live `data/specs/` numbers are in the README.
 
-## New sheets (54)
+## New sheets (60)
 
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261118/ENPowerBeastH3PlusCQ7DatasheetV1.120261112.pdf - 5 model columns, 0 register models
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261118/ENPowerBeastseparateP3PlusCQ20DatasheetV1.120261112.pdf - 5 model columns, 0 register models
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENMegaLinkDatasheetV1.120261030.pdf - table not read
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubeHQ3PlusVQ11.0DQ7DQ5.5datasheetV1.120261118.pdf - table not read
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubePQ1PlusVQ7.3CQ7wCQ5.5wdatasheetEUV1.120261118.pdf - table not read
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubePQ3PlusVQ11.0CQ7CQ5.5datasheetEUV1.120261118.pdf - table not read
-- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENS28datasheetV1.320261105.pdf - 5 model columns, 0 register models
-- Sungrow: https://info-support.sungrowpower.com/datasheet-material/3b213d98-3a8a-4de5-8c8f-89dfbfd11578.pdf - 1 model columns, 0 register models
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROGDatasheetV1.020261117.pdf - table not read
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROHCDatasheetV1.120261118.pdf - table not read
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROHCG2DatasheetV1.020261117.pdf - table not read
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXSPDatasheetV1.020261124.pdf - 1 model columns, 0 register models
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH1G2WLDatasheetV1.320261113.pdf - 7 model columns, 0 register models
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH3PRODatasheetV2.720261113.pdf - 6 model columns, 0 register models
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH3SmartDatasheetV2.120261113.pdf - 7 model columns, 0 register models
+- Fox ESS: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENKHKADatasheetV2.420261113.pdf - 5 model columns, 0 register models
+- Sungrow: https://info-support.sungrowpower.com/application/pdf/2025/07/17/DS_20250710_EMS3000CP_Datasheet_V17_EN.pdf - table not read
+- Sungrow: https://info-support.sungrowpower.com/datasheet-material/0da65c8f-4d47-4ef8-928a-169ad30167bf.pdf - table not read
+- Sungrow: https://info-support.sungrowpower.com/datasheet-material/817a8895-fd07-493f-9997-3928a593a519.pdf - table not read
+- Sungrow: https://info-support.sungrowpower.com/datasheet-material/dd8ec9ce-1bf1-4a36-aacc-86e8095c6605.pdf - 1 model columns, 0 register models
+- Sungrow: https://info-support.sungrowpower.com/product-material/2d5a4111-aff5-4d78-9173-e9e6e5c6fa09.pdf - table not read
+- Sungrow: https://info-support.sungrowpower.com/product-material/f419fe49-2960-4bb3-a480-cf8f85b6b63a.pdf - 2 model columns, 0 register models
 - Kostal: https://www.kostal-solar-electric.com/fileadmin/downloadcenter/kse/DB/KSEM-KEM/DB_KSEM-G2_en.pdf - table not read
 - SMA: https://files.sma.de/downloads/CELLULARMODEM-DS-en-19.pdf - table not read
 - SMA: https://files.sma.de/downloads/MC-Boxen-DS-en-20.pdf - table not read
@@ -86,13 +92,18 @@ none
 
 - Solis: route `solis`: RuntimeError: navbar API HTTP 500
 
-## Sheets whose table could not be read (46)
+## Sheets whose table could not be read (51)
 
-- Fox ESS: ENMegaLinkDatasheetV1.120261030.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENMegaLinkDatasheetV1.120261030.pdf) - no model columns found
-- Fox ESS: ENPowerCubeHQ3PlusVQ11.0DQ7DQ5.5datasheetV1.120261118.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubeHQ3PlusVQ11.0DQ7DQ5.5datasheetV1.120261118.pdf) - no model columns found
-- Fox ESS: ENPowerCubePQ1PlusVQ7.3CQ7wCQ5.5wdatasheetEUV1.120261118.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubePQ1PlusVQ7.3CQ7wCQ5.5wdatasheetEUV1.120261118.pdf) - no model columns found
-- Fox ESS: ENPowerCubePQ3PlusVQ11.0CQ7CQ5.5datasheetEUV1.120261118.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261120/ENPowerCubePQ3PlusVQ11.0CQ7CQ5.5datasheetEUV1.120261118.pdf) - no model columns found
-- Sungrow: 3b213d98-3a8a-4de5-8c8f-89dfbfd11578.pdf (https://info-support.sungrowpower.com/datasheet-material/3b213d98-3a8a-4de5-8c8f-89dfbfd11578.pdf) - title only, no table columns
+- Fox ESS: ENEPSBOXPROGDatasheetV1.020261117.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROGDatasheetV1.020261117.pdf) - no model columns found
+- Fox ESS: ENEPSBOXPROHCDatasheetV1.120261118.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROHCDatasheetV1.120261118.pdf) - no model columns found
+- Fox ESS: ENEPSBOXPROHCG2DatasheetV1.020261117.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXPROHCG2DatasheetV1.020261117.pdf) - no model columns found
+- Fox ESS: ENEPSBOXSPDatasheetV1.020261124.pdf (https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXSPDatasheetV1.020261124.pdf) - title only, no table columns
+- Sungrow: DS_20250710_EMS3000CP_Datasheet_V17_EN.pdf (https://info-support.sungrowpower.com/application/pdf/2025/07/17/DS_20250710_EMS3000CP_Datasheet_V17_EN.pdf) - no model columns found
+- Sungrow: 0da65c8f-4d47-4ef8-928a-169ad30167bf.pdf (https://info-support.sungrowpower.com/datasheet-material/0da65c8f-4d47-4ef8-928a-169ad30167bf.pdf) - no model columns found
+- Sungrow: 817a8895-fd07-493f-9997-3928a593a519.pdf (https://info-support.sungrowpower.com/datasheet-material/817a8895-fd07-493f-9997-3928a593a519.pdf) - no model columns found
+- Sungrow: dd8ec9ce-1bf1-4a36-aacc-86e8095c6605.pdf (https://info-support.sungrowpower.com/datasheet-material/dd8ec9ce-1bf1-4a36-aacc-86e8095c6605.pdf) - title only, no table columns
+- Sungrow: 2d5a4111-aff5-4d78-9173-e9e6e5c6fa09.pdf (https://info-support.sungrowpower.com/product-material/2d5a4111-aff5-4d78-9173-e9e6e5c6fa09.pdf) - no model columns found
+- Sungrow: f419fe49-2960-4bb3-a480-cf8f85b6b63a.pdf (https://info-support.sungrowpower.com/product-material/f419fe49-2960-4bb3-a480-cf8f85b6b63a.pdf) - title only, no table columns
 - Kostal: DB_KSEM-G2_en.pdf (https://www.kostal-solar-electric.com/fileadmin/downloadcenter/kse/DB/KSEM-KEM/DB_KSEM-G2_en.pdf) - no model columns found
 - SMA: CELLULARMODEM-DS-en-19.pdf (https://files.sma.de/downloads/CELLULARMODEM-DS-en-19.pdf) - no model columns found
 - SMA: MC-Boxen-DS-en-20.pdf (https://files.sma.de/downloads/MC-Boxen-DS-en-20.pdf) - no model columns found
@@ -135,7 +146,7 @@ none
 - SMA: c91e26b2_STPxx-50-DS-en-24.pdf (https://files.sma.de/downloads/STPxx-50-DS-en-24.pdf) - no model columns found
 - SMA: STPxx-80-DS-en-11.pdf (https://files.sma.de/downloads/STPxx-80-DS-en-11.pdf) - no model columns found
 
-## Listed, not fetched (robots.txt) (500)
+## Listed, not fetched (robots.txt) (517)
 
 - Growatt: https://en.growatt.com/upload/file/20220808/4e89e43b3290828dc7f7f2edec0e0bbe.pdf
 - Growatt: https://en.growatt.com/upload/file/20220808/68d5ede867aea7484d9687e0745c0536.pdf
@@ -192,6 +203,9 @@ none
 - Growatt: https://en.growatt.com/upload/file/ACE%20261H-2H_Datasheet_EN_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/ACE_209H-2H_Datasheet_EN_202405.pdf
 - Growatt: https://en.growatt.com/upload/file/ACE_209H-2H_Datasheet_EN_2026.pdf
+- Growatt: https://en.growatt.com/upload/file/ALP%2010.0L-B1_Datasheet_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/ALP%2020.0L-B1_Datasheet_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/ALP%205.5L-B1_Datasheet_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP_18.0L-B1_Datasheet_Preliminary%20Version_20261106.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP_18.0L-B2_Datasheet_Preliminary%20Version_20261111.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP_LV_Battery_Datasheet_EN%20_202606.pdf
@@ -248,6 +262,8 @@ none
 - Growatt: https://en.growatt.com/upload/file/AXE_5.0L_Modular_Battery_New_Datasheet_EN_202412.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_5.0L_Modular_Battery_New_Datasheet_EN_202506.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_50.0&60.0H-1HT-E1_EU_Datasheet_EN_202410.pdf
+- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166K-XHU%20Hybrid%20Inverter%20+%20ACE%20261H-2H%20Battery%20System%20Datasheet_EN_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/C&I%20WIT%2063~125kW%20Hybrid%20Inverter%20+%20AXE%2080~261H-2H%20Battery%20System%20Datasheet_EN_202610.pdf
 - Growatt: https://en.growatt.com/upload/file/C&I%20WIT%2063~125kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202610.pdf
 - Growatt: https://en.growatt.com/upload/file/Datasheet_AURA%205000_20260409.pdf
@@ -406,11 +422,14 @@ none
 - Growatt: https://en.growatt.com/upload/file/SPI_3000-22000_Datasheet_EN_202109.pdf
 - Growatt: https://en.growatt.com/upload/file/SPI_750-4000TL2-HV_Datasheet-2509.pdf
 - Growatt: https://en.growatt.com/upload/file/SPI_750-4000TL2-HV_Datasheet_EN_202205.pdf
+- Growatt: https://en.growatt.com/upload/file/SPM%2016000~20000TL-HU_Datasheet_EN_202609.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM-2CT-C_datasheet_202601.pdf
+- Growatt: https://en.growatt.com/upload/file/SPM_10000-12000TL-HU2_Datasheet_EN_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_2500-6000TL-HU2_Datasheet_EN_202608.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_2500-6000TL-HU2_Datasheet_EN_202609.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_2500-6000TL-HU2_Datasheet_EN_202610.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_2500-6000TL-HU2_Datasheet_EN_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/SPM_2500-8000TL-HU2_Datasheet_EN_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_3000-6000TL-HU_Datasheet_EN_202601.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_3000-6000TL-HU_Datasheet_Pakistan_Version%20201511.pdf
 - Growatt: https://en.growatt.com/upload/file/SPM_8000-10000TL-HU2_Datasheet_EN_202609.pdf
@@ -429,15 +448,7 @@ none
 - Growatt: https://en.growatt.com/upload/file/Shine4G-X_Datasheet_EN_202108.pdf
 - Growatt: https://en.growatt.com/upload/file/ShineGPRS-F_Datasheet_EN_202108.pdf
 - Growatt: https://en.growatt.com/upload/file/ShineGPRS-X_Datasheet_EN_202108.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineLan-X_Datasheet_EN_202108.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineLink-X2_datasheet_202507.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineLink-X_Datasheet_EN.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineLink-X_Datasheet_EN_202108.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineMaster4G-X_Datasheet_EN_202511.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineMaster_Datasheet_EN_202108.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineSEM-X-RM_Datasheet_EN_202307.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineSEM-X-RM_Datasheet_EN_202403.pdf
-- ... 200 more in the manifest
+- ... 217 more in the manifest
 
 ## Blocked, by rule
 
@@ -449,5 +460,4 @@ none
 
 ## Log
 
-- hoymiles: dr_getdownloadproducts eid=105 HTTP 504
-- hoymiles: 22 series, 64 products, 1067 files listed
+- hoymiles: 22 series, 68 products, 1098 files listed

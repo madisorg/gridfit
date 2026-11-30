@@ -708,6 +708,18 @@
   ]
  },
  {
+  "brand": "Alpha ESS",
+  "family": "Smile-G3-EVCT11",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does Alpha ESS Smile-G3-EVCT11 work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
   "brand": "Alphatec",
   "family": "Ladesäule Twin",
   "class": "wallbox",
@@ -1918,7 +1930,7 @@
   "curated": false,
   "faq": {
    "q": "Does Bluetti BLUETTI Modbus work locally with Home Assistant?",
-   "a": "Yes, according to the public sources: the HA core integration “BLUETTI Modbus” talks to it over the local network, read-only as far as we can tell."
+   "a": "Yes, according to the public sources: the HA core integration “BLUETTI Modbus” talks to it over the local network and exposes settable entities, not only sensors."
   },
   "registers": [],
   "models": []
@@ -9235,7 +9247,7 @@
   "curated": true,
   "faq": {
    "q": "Does Fronius Symo/Primo GEN24 (hybrid) work locally with Home Assistant?",
-   "a": "Yes, according to the public sources: the HA core integration “Fronius” and the HACS integration “Fronius Modbus” talk to it over the local network and expose settable entities, not only sensors; evcc supports it locally and lets evcc control it."
+   "a": "Yes, according to the public sources: the HA core integration “Fronius” talks to it over the local network and exposes settable entities, not only sensors; evcc supports it locally and lets evcc control it."
   },
   "registers": [
    "AT",
@@ -19813,6 +19825,18 @@
     "trust": "exact"
    }
   ]
+ },
+ {
+  "brand": "Matismart",
+  "family": "MPM4000",
+  "class": "meter",
+  "curated": false,
+  "faq": {
+   "q": "Does Matismart MPM4000 work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally for metering."
+  },
+  "registers": [],
+  "models": []
  },
  {
   "brand": "MaxStorage",
@@ -34662,6 +34686,18 @@
   "models": []
  },
  {
+  "brand": "SolaX",
+  "family": "X3 Hybrid G2",
+  "class": "hybrid",
+  "curated": false,
+  "faq": {
+   "q": "Does SolaX X3 Hybrid G2 work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
   "brand": "Solinteg",
   "family": "Integ ONE GEN2",
   "class": "hybrid",
@@ -39904,6 +39940,18 @@
   "curated": false,
   "faq": {
    "q": "Does Weidmüller EM122-RTU-2P work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally for metering."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
+  "brand": "whatwatt",
+  "family": "Go",
+  "class": "meter",
+  "curated": false,
+  "faq": {
+   "q": "Does whatwatt Go work locally with Home Assistant?",
    "a": "We found no Home Assistant integration for it; evcc supports it locally for metering."
   },
   "registers": [],

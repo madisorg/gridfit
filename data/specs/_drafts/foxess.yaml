@@ -220,6 +220,36 @@ sources:
   title: S28 Datasheet
   sha256: 13193b55a4c6c1cfbcf9c09b0c1c55c397eb8cefb714f5b9899ad2d48fdf5202
   seen: '2026-11-23'
+- id: enepsboxspdatasheetv1.020261124
+  url: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENEPSBOXSPDatasheetV1.020261124.pdf
+  file: ENEPSBOXSPDatasheetV1.020261124.pdf
+  title: EPS BOX-SP Datasheet
+  sha256: 65adebcbb5cba35c40fd627c6f177b0dd2738067a16950f0d312b8cf4cf1d624
+  seen: '2026-11-30'
+- id: enh3smartdatasheetv2.120261113
+  url: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH3SmartDatasheetV2.120261113.pdf
+  file: ENH3SmartDatasheetV2.120261113.pdf
+  title: H3 Smart Datasheet
+  sha256: d0b905d002ace6b86349f5eaf18614b3f3f36e3595a062c2abcb591b8aebf4b1
+  seen: '2026-11-30'
+- id: enh1g2wldatasheetv1.320261113
+  url: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH1G2WLDatasheetV1.320261113.pdf
+  file: ENH1G2WLDatasheetV1.320261113.pdf
+  title: H1(G2)/AC1(G2)-WL Datasheet
+  sha256: 905db1d58ce6795deb7a8eaf482f01fba9e79dfc99620860de7741308c82316c
+  seen: '2026-11-30'
+- id: enh3prodatasheetv2.720261113
+  url: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENH3PRODatasheetV2.720261113.pdf
+  file: ENH3PRODatasheetV2.720261113.pdf
+  title: H3 Pro Datasheet
+  sha256: 98fab17bec67df36fad2daa8dc12b9b271e6e7b5d656c2ad89b530ad3c73e470
+  seen: '2026-11-30'
+- id: enkhkadatasheetv2.420261113
+  url: https://www.fox-ess.com/Public/Uploads/uploadfile/files/20261125/ENKHKADatasheetV2.420261113.pdf
+  file: ENKHKADatasheetV2.420261113.pdf
+  title: KH/KA Datasheet
+  sha256: 5ccdb8c66fed73fd1c36a5a2a87c17eefc841b1173c2b9d02d34ebf35724091a
+  seen: '2026-11-30'
 models:
 - code: EQ5000-P-L2
   mppt: null
@@ -2577,3 +2607,309 @@ models:
   raw:
     mppt: '4'
     ac_va: '2400'
+- code: H1-G2
+  mppt: null
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: null
+  pv_kw: null
+  source: enepsboxspdatasheetv1.020261124
+  raw: {}
+  note: 'single-model sheet: the code is from the title, the values are to be read by hand'
+- code: H3-5.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 11.0
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '11000'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-6.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 13.2
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '13200'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-8.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 17.6
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '17600'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-9.9-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 18.0
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '18000'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-10.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 18.0
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '18000'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-12.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 22.5
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '22500'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H3-15.0-Smart
+  mppt: 20
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: 22.5
+  source: enh3smartdatasheetv2.120261113
+  raw:
+    mppt: 20/20/20
+    pv_w: '22500'
+    phases: 400/230; 380/220, 3L/N/PE
+- code: H1-2.5-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 2.75
+  ac_a: null
+  phases: null
+  pv_kw: 5.0
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '2750'
+    pv_w: '5000'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-3.0-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 3.3
+  ac_a: null
+  phases: null
+  pv_kw: 6.0
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '3300'
+    pv_w: '6000'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-3.7-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 4.05
+  ac_a: null
+  phases: null
+  pv_kw: 7.4
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: 4048/3680*1
+    pv_w: '7400'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-4.0-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 4.4
+  ac_a: null
+  phases: null
+  pv_kw: 8.0
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '4400'
+    pv_w: '8000'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-4.6-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 5.06
+  ac_a: null
+  phases: null
+  pv_kw: 9.2
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '5060'
+    pv_w: '9200'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-5.0-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 5.5
+  ac_a: null
+  phases: null
+  pv_kw: 10.0
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '5500'
+    pv_w: '10000'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H1-6.0-E-G2-WL
+  mppt: null
+  ac_kw: null
+  ac_kva: 6.6
+  ac_a: null
+  phases: null
+  pv_kw: 12.0
+  source: enh1g2wldatasheetv1.320261113
+  raw:
+    mppt: '6000'
+    ac_va: '6600'
+    pv_w: '12000'
+    phases: 13.6 27.3 34.9 36.4 41.8 45.5 54.5
+- code: H3-Pro-15.0
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: H3-Pro-20.0
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: H3-Pro-24.9
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: H3-Pro-25.0
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: H3-Pro-29.9
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: H3-Pro-30.0
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 3
+  pv_kw: null
+  source: enh3prodatasheetv2.720261113
+  raw:
+    mppt: '3'
+    phases: 400 230 380 220 3L
+- code: KH7
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 1
+  pv_kw: null
+  source: enkhkadatasheetv2.420261113
+  raw:
+    mppt: '3'
+    phases: 220 230 240 (180 270)
+- code: KH8
+  mppt: 3
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 1
+  pv_kw: null
+  source: enkhkadatasheetv2.420261113
+  raw:
+    mppt: '3'
+    phases: 220 230 240 (180 270)
+- code: KH9
+  mppt: 4
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 1
+  pv_kw: null
+  source: enkhkadatasheetv2.420261113
+  raw:
+    mppt: '4'
+    phases: 220 230 240 (180 270)
+- code: KH10
+  mppt: 4
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 1
+  pv_kw: null
+  source: enkhkadatasheetv2.420261113
+  raw:
+    mppt: '4'
+    phases: 220 230 240 (180 270)
+- code: KH10.5
+  mppt: 4
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: 1
+  pv_kw: null
+  source: enkhkadatasheetv2.420261113
+  raw:
+    mppt: '4'
+    phases: 220 230 240 (180 270)

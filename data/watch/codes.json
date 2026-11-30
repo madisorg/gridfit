@@ -90,6 +90,20 @@
   "first_seen": "2026-10-31",
   "source": "evcc-releases"
  },
+ "0HREGEL": {
+  "baseline": false,
+  "brand": "Huawei",
+  "code": "0h-Regel",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine-de"
+ },
+ "10PERCENTAGEPOINT": {
+  "baseline": false,
+  "brand": "Ratio",
+  "code": "10-percentage-point",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine"
+ },
  "10YEAR": {
   "baseline": false,
   "brand": "Anker SOLIX",
@@ -825,6 +839,13 @@
   "code": "6f3ae09",
   "first_seen": "2026-11-09",
   "source": "evcc-releases"
+ },
+ "6HREGEL": {
+  "baseline": false,
+  "brand": "Huawei",
+  "code": "6h-Regel",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine-de"
  },
  "70F3999": {
   "baseline": true,
@@ -1961,6 +1982,13 @@
   "first_seen": "2026-10-31",
   "source": "kostal-pages"
  },
+ "ENERGY2MARKET": {
+  "baseline": false,
+  "brand": "Huawei",
+  "code": "Energy2Market",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine-de"
+ },
  "EP11": {
   "baseline": true,
   "brand": "Fox ESS",
@@ -2171,6 +2199,13 @@
   "first_seen": "2026-10-31",
   "source": "deye-products"
  },
+ "GBFMODULAROUTDOORCI": {
+  "baseline": false,
+  "brand": "Deye",
+  "code": "GB-F-MODULAR-OUTDOOR-CI",
+  "first_seen": "2026-11-30",
+  "source": "deye-products"
+ },
  "GBL": {
   "baseline": true,
   "brand": "Deye",
@@ -2289,6 +2324,20 @@
   "code": "H3-Pro/Smart",
   "first_seen": "2026-10-31",
   "source": "evcc-templates"
+ },
+ "HESS5224H": {
+  "baseline": false,
+  "brand": "Hoymiles",
+  "code": "HESS-522-4h",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine"
+ },
+ "HESS5224HS": {
+  "baseline": false,
+  "brand": "Hoymiles",
+  "code": "HESS-522-4h-S",
+  "first_seen": "2026-11-30",
+  "source": "pv-magazine"
  },
  "HP": {
   "baseline": true,
@@ -4112,6 +4161,13 @@
   "code": "SYMO-GEN24-8-0-SC",
   "first_seen": "2026-10-31",
   "source": "fronius-products"
+ },
+ "T105T125": {
+  "baseline": false,
+  "brand": "SolaX",
+  "code": "T105-T125",
+  "first_seen": "2026-11-30",
+  "source": "solax-products"
  },
  "TAURO503D": {
   "baseline": true,

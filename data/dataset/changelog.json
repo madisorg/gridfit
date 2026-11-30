@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-11-30",
+  "added": [
+   "evcc:matismart-mpm4000:MPM4000:Matismart | MPM4000",
+   "evcc:ocpp-enplus:Smile-G3-EVCT11:Alpha ESS | Smile-G3-EVCT11",
+   "evcc:solax-hybrid-g2:X3 Hybrid G2:SolaX | X3 Hybrid G2",
+   "evcc:whatwatt-go:Go:whatwatt | Go"
+  ],
+  "removed": [
+   "hacs:redpomodoro/fronius_modbus:Fronius | Symo/Primo GEN24 (hybrid)"
+  ],
+  "changed": [
+   {
+    "row": "ha_core:bluetti_modbus:Bluetti | BLUETTI Modbus",
+    "field": "control",
+    "old": "read",
+    "new": "write"
+   }
+  ]
+ },
+ {
   "date": "2026-11-23",
   "added": [
    "evcc:powerfox-poweropti-local:Powerfox | Powerfox poweropti local"
