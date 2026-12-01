@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-01",
+  "added": [
+   "evcc:bender-cc:ICC1314:Bender | ICC1314",
+   "evcc:bender-cc:ICC1324:Bender | ICC1324",
+   "evcc:bender-cc:IQ:dezony | IQ",
+   "evcc:omcci-mennekes:AMTRON 4Business 600:Mennekes | AMTRON 4Business 600",
+   "evcc:omcci-mennekes:AMTRON 4Business 700 11 kW:Mennekes | AMTRON 4Business 700 11 kW",
+   "evcc:omcci-mennekes:AMTRON 4Business 700 22 kW:Mennekes | AMTRON 4Business 700 22 kW",
+   "evcc:omcci-mennekes:AMTRON 4You 400:Mennekes | AMTRON 4You 400",
+   "evcc:omcci-mennekes:AMTRON 4You 500 11 kW:Mennekes | AMTRON 4You 500 11 kW",
+   "evcc:omcci-mennekes:AMTRON 4You 500 22 kW:Mennekes | AMTRON 4You 500 22 kW",
+   "evcc:omcci-mennekes:Charging Station 11 kW:Viessmann | Charging Station 11 kW",
+   "evcc:omcci-mennekes:Charging Station 22 kW:Viessmann | Charging Station 22 kW",
+   "evcc:omcci-mennekes:ENECTOR G2:Kostal | ENECTOR G2"
+  ],
+  "removed": [
+   "evcc:bender-icc:AMTRON 4Business 600:Mennekes | AMTRON 4Business 600",
+   "evcc:bender-icc:AMTRON 4Business 700 11 kW:Mennekes | AMTRON 4Business 700 11 kW",
+   "evcc:bender-icc:AMTRON 4Business 700 22 kW:Mennekes | AMTRON 4Business 700 22 kW",
+   "evcc:bender-icc:AMTRON 4You 400:Mennekes | AMTRON 4You 400",
+   "evcc:bender-icc:AMTRON 4You 500 11 kW:Mennekes | AMTRON 4You 500 11 kW",
+   "evcc:bender-icc:AMTRON 4You 500 22 kW:Mennekes | AMTRON 4You 500 22 kW",
+   "evcc:bender-icc:ICC1314:Bender | ICC1314",
+   "evcc:bender-icc:ICC1324:Bender | ICC1324"
+  ],
+  "changed": []
+ },
+ {
   "date": "2026-11-30",
   "added": [
    "evcc:matismart-mpm4000:MPM4000:Matismart | MPM4000",

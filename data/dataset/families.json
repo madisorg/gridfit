@@ -3854,7 +3854,7 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-25K-SG02HP3-EU- AM3",
+    "model": "SUN-25K-SG02HP3-EU-AM3",
     "registers": {
      "PL": "listed"
     },
@@ -3879,7 +3879,7 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-29.9K-SG02HP3-EU- AM3",
+    "model": "SUN-29.9K-SG02HP3-EU-AM3",
     "registers": {
      "PL": "listed"
     },
@@ -4130,7 +4130,14 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-10K-SG05LP1-EU- AM2-P",
+    "model": "SUN-10K-SG05LP1-EU-AM2-P",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-10K-SG06LP1-EU-BM3",
     "registers": {
      "PL": "listed"
     },
@@ -4144,7 +4151,14 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-12K-SG01LP1-EU- AM3-P",
+    "model": "SUN-12K-SG01LP1-EU-AM3-P",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-12K-SG06LP1-EU-BM3",
     "registers": {
      "PL": "listed"
     },
@@ -4158,7 +4172,7 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-14K-SG01LP1-EU- AM3-P",
+    "model": "SUN-14K-SG01LP1-EU-AM3-P",
     "registers": {
      "PL": "listed"
     },
@@ -4172,14 +4186,14 @@
     "trust": "alias"
    },
    {
-    "model": "SUN-16K-SG01LP1-EU- AM3-P",
+    "model": "SUN-16K-SG01LP1-EU-AM3-P",
     "registers": {
      "PL": "listed"
     },
     "trust": "alias"
    },
    {
-    "model": "SUN-18K-SG01LP1-EU- AM3-P",
+    "model": "SUN-18K-SG01LP1-EU-AM3-P",
     "registers": {
      "PL": "listed"
     },
@@ -4222,6 +4236,13 @@
     "trust": "alias"
    },
    {
+    "model": "SUN-3.6K-SG06LP1-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-3K-SG04LP1-EU",
     "registers": {
      "NL": "listed"
@@ -4250,11 +4271,39 @@
     "trust": "exact"
    },
    {
+    "model": "SUN-3K-SG06LP1-24-EU-BM1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-3K-SG06LP1-EU-BM1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-4.6K-SG06LP1-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-4K-SG06LP1-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-5K-SG03LP1-EU",
     "registers": {
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -4288,6 +4337,13 @@
    },
    {
     "model": "SUN-5K-SG05LP1-EU-AM2-P",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-5K-SG06LP1-EU-BM2",
     "registers": {
      "PL": "listed"
     },
@@ -4329,6 +4385,13 @@
     "trust": "alias"
    },
    {
+    "model": "SUN-6K-SG06LP1-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-7.6K-SG05LP1-EU",
     "registers": {
      "PL": "listed"
@@ -4337,6 +4400,13 @@
    },
    {
     "model": "SUN-7.6K-SG05LP1-EU-AM2-P",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-7.6K-SG06LP1-EU-BM3",
     "registers": {
      "PL": "listed"
     },
@@ -4357,6 +4427,13 @@
     "trust": "alias"
    },
    {
+    "model": "SUN-7K-SG06LP1-EU-BM3",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-8K-SG05LP1-EU",
     "registers": {
      "PL": "listed"
@@ -4365,6 +4442,13 @@
    },
    {
     "model": "SUN-8K-SG05LP1-EU-AM2-P",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-8K-SG06LP1-EU-BM3",
     "registers": {
      "PL": "listed"
     },
@@ -4386,6 +4470,7 @@
    "CZ",
    "EE",
    "NL",
+   "PL",
    "SE"
   ],
   "models": [
@@ -4508,11 +4593,25 @@
     "trust": "alias"
    },
    {
+    "model": "SUN-3K-SG06LP3-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-4K-SG05LP3-EU-SM2",
     "registers": {
      "AT": "listed with restrictions",
      "CZ": "listed",
      "EE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-4K-SG06LP3-EU-BM2",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -4539,6 +4638,13 @@
      "AT": "listed with restrictions",
      "CZ": "listed",
      "EE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN-5K-SG06LP3-EU-BM2",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -4570,6 +4676,13 @@
     "trust": "alias"
    },
    {
+    "model": "SUN-6K-SG06LP3-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "SUN-8K-SG04LP3-EU",
     "registers": {
      "AT": "listed with restrictions",
@@ -4595,8 +4708,27 @@
      "EE": "listed"
     },
     "trust": "alias"
+   },
+   {
+    "model": "SUN-8K-SG06LP3-EU-BM2",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    }
   ]
+ },
+ {
+  "brand": "dezony",
+  "family": "IQ",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does dezony IQ work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
  },
  {
   "brand": "DJI",
@@ -5548,13 +5680,7 @@
     "model": "EF-EA-AC-P2K-600",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-AC-P2K-600 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5563,13 +5689,7 @@
     "model": "EF-EA-AC-P2K-800",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-AC-P2K-800 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5578,13 +5698,7 @@
     "model": "EF-EA-HD-M2K-600",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-M2K-600 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5593,13 +5707,7 @@
     "model": "EF-EA-HD-M2K-800",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-M2K-800 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5608,13 +5716,7 @@
     "model": "EF-EA-HD-P2K-600",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-P2K-600 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5623,13 +5725,7 @@
     "model": "EF-EA-HD-P2K-800",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-P2K-800 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5638,13 +5734,7 @@
     "model": "EF-EA-HD-U2K-600",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-U2K-600 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5653,13 +5743,7 @@
     "model": "EF-EA-HD-U2K-800",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-U2K-800 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5668,13 +5752,7 @@
     "model": "EF-EA-HD-U4K-600",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-U4K-600 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -5683,13 +5761,7 @@
     "model": "EF-EA-HD-U4K-800",
     "registers": {
      "AT": "listed with restrictions",
-     "NL": "listed"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "EF-EA-HD-U4K-800 A",
-    "registers": {
+     "NL": "listed",
      "PL": "listed"
     },
     "trust": "alias"
@@ -6245,7 +6317,7 @@
     "model": "ENCHARGE-10T-1P-INT",
     "registers": {
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "exact"
    },
@@ -6261,7 +6333,7 @@
     "model": "IQBATTERY-5P-1P-INT",
     "registers": {
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -6276,7 +6348,7 @@
     "model": "IQBATTERY-5P-3P-INT",
     "registers": {
      "PL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -6346,7 +6418,7 @@
      "AT": "listed with restrictions",
      "NL": "listed",
      "PL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -6366,7 +6438,7 @@
      "AT": "listed with restrictions",
      "NL": "listed",
      "PL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -7075,7 +7147,7 @@
     "trust": "exact"
    },
    {
-    "model": "IQ9N-A-ACM-INT-NM wraz z Envoy ENV-S-WM- 230 /ENV-S-EM-230",
+    "model": "IQ9N-A-ACM-INT-NM wraz z Envoy ENV-S-WM-230 /ENV-S-EM-230",
     "registers": {
      "PL": "listed"
     },
@@ -7133,7 +7205,7 @@
     "trust": "alias"
    },
    {
-    "model": "IQ9N-A-INT wraz z Envoy ENV-S-WM-230 /ENV-S- EM-230",
+    "model": "IQ9N-A-INT wraz z Envoy ENV-S-WM-230 /ENV-S-EM-230",
     "registers": {
      "PL": "listed"
     },
@@ -9258,7 +9330,7 @@
   ],
   "models": [
    {
-    "model": "Primo Gen24 3.0",
+    "model": "PRIMO GEN24 3.0",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -9266,7 +9338,7 @@
     "trust": "exact"
    },
    {
-    "model": "Primo Gen24 3.6",
+    "model": "PRIMO GEN24 3.6",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -9292,7 +9364,7 @@
     "trust": "alias"
    },
    {
-    "model": "Primo Gen24 4.0",
+    "model": "PRIMO GEN24 4.0",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -9300,7 +9372,7 @@
     "trust": "exact"
    },
    {
-    "model": "Primo Gen24 4.6",
+    "model": "PRIMO GEN24 4.6",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -9326,7 +9398,7 @@
     "trust": "alias"
    },
    {
-    "model": "Primo Gen24 5.0",
+    "model": "PRIMO GEN24 5.0",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -9343,7 +9415,7 @@
     "trust": "alias"
    },
    {
-    "model": "Primo Gen24 6.0",
+    "model": "PRIMO GEN24 6.0",
     "registers": {
      "CZ": "listed",
      "NL": "listed"
@@ -10465,28 +10537,42 @@
    {
     "model": "Wattpilot Flex Home 11 C6",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed with restrictions"
     },
     "trust": "exact"
    },
    {
     "model": "Wattpilot Flex Home 22 C6",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed with restrictions"
+    },
+    "trust": "exact"
+   },
+   {
+    "model": "Wattpilot Flex Home 22 CP6",
+    "registers": {
+     "AT": "listed with restrictions"
     },
     "trust": "exact"
    },
    {
     "model": "Wattpilot Flex Pro 11 C6E",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed with restrictions"
     },
     "trust": "exact"
    },
    {
     "model": "Wattpilot Flex Pro 22 C6E",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed with restrictions"
+    },
+    "trust": "exact"
+   },
+   {
+    "model": "Wattpilot Flex Pro 22 CP6E",
+    "registers": {
+     "AT": "listed with restrictions"
     },
     "trust": "exact"
    },
@@ -11293,7 +11379,7 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -11350,7 +11436,7 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -11375,7 +11461,7 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -11463,7 +11549,7 @@
    {
     "model": "GW6000D-NS",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "exact"
    },
@@ -12726,15 +12812,31 @@
    "CZ",
    "EE",
    "NL",
+   "PL",
    "SE"
   ],
   "models": [
+   {
+    "model": "MAX 100KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
    {
     "model": "MAX 100KTL3-X LV",
     "registers": {
      "EE": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 110KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -12743,7 +12845,15 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 120KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -12752,7 +12862,22 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 125KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 125KTL3-X2 MV",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -12761,7 +12886,57 @@
     "registers": {
      "EE": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 125KTL3-X MV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 133KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 133KTL3-X LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 136KTL3-X2 MV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 136KTL3-X MV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 150KTL3-X2 MV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 150KTL3-X MV",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -12824,6 +12999,20 @@
      "SE": "listed"
     },
     "trust": "exact"
+   },
+   {
+    "model": "MAX 80KTL3-X2 LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MAX 80KTL3-X LV",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    },
    {
     "model": "MIC 1000TL-X",
@@ -12901,7 +13090,7 @@
     "model": "MIC 3300TL-X",
     "registers": {
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "exact"
    },
@@ -13589,6 +13778,13 @@
     "trust": "exact"
    },
    {
+    "model": "MODA 10KTL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "MODA 10KTL3-HU-1",
     "registers": {
      "SE": "listed"
@@ -13636,6 +13832,20 @@
      "SE": "listed"
     },
     "trust": "exact"
+   },
+   {
+    "model": "MODA 10KTL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 12KTL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    },
    {
     "model": "MODA 12KTL3-HU-1",
@@ -13687,6 +13897,20 @@
     "trust": "exact"
    },
    {
+    "model": "MODA 12KTL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 15KTL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "MODA 15KTL3-HU-1",
     "registers": {
      "SE": "listed"
@@ -13734,6 +13958,20 @@
      "SE": "listed"
     },
     "trust": "exact"
+   },
+   {
+    "model": "MODA 15KTL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 4000TL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    },
    {
     "model": "MODA 4000TL3-HU-1",
@@ -13785,6 +14023,20 @@
     "trust": "exact"
    },
    {
+    "model": "MODA 4000TL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 5000TL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "MODA 5000TL3-HU-1",
     "registers": {
      "SE": "listed"
@@ -13832,6 +14084,20 @@
      "SE": "listed"
     },
     "trust": "exact"
+   },
+   {
+    "model": "MODA 5000TL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 6000TL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    },
    {
     "model": "MODA 6000TL3-HU-1",
@@ -13883,6 +14149,20 @@
     "trust": "exact"
    },
    {
+    "model": "MODA 6000TL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "MODA 8000TL3-HU (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "MODA 8000TL3-HU-1",
     "registers": {
      "SE": "listed"
@@ -13930,6 +14210,13 @@
      "SE": "listed"
     },
     "trust": "exact"
+   },
+   {
+    "model": "MODA 8000TL3-HU-Y (Y=1, 2, 3, 4, 5, 6, 7)",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
    }
   ]
  },
@@ -14572,6 +14859,7 @@
    {
     "model": "WIT 10K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed"
     },
     "trust": "alias"
@@ -14586,6 +14874,7 @@
    {
     "model": "WIT 12K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "SE": "listed"
     },
@@ -14601,6 +14890,7 @@
    {
     "model": "WIT 15K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed"
     },
     "trust": "alias"
@@ -14613,6 +14903,13 @@
     "trust": "alias"
    },
    {
+    "model": "WIT 17K-HU",
+    "registers": {
+     "CZ": "listed"
+    },
+    "trust": "exact"
+   },
+   {
     "model": "WIT 17K-XHU",
     "registers": {
      "EE": "listed"
@@ -14620,11 +14917,39 @@
     "trust": "alias"
    },
    {
+    "model": "WIT 18K-HU",
+    "registers": {
+     "CZ": "listed"
+    },
+    "trust": "exact"
+   },
+   {
+    "model": "WIT 20K-HU",
+    "registers": {
+     "CZ": "listed"
+    },
+    "trust": "exact"
+   },
+   {
     "model": "WIT 20K-XHU",
     "registers": {
      "EE": "listed"
     },
     "trust": "alias"
+   },
+   {
+    "model": "WIT 22K-HU",
+    "registers": {
+     "CZ": "listed"
+    },
+    "trust": "exact"
+   },
+   {
+    "model": "WIT 25K-HU",
+    "registers": {
+     "CZ": "listed"
+    },
+    "trust": "exact"
    },
    {
     "model": "WIT 25K-XHU",
@@ -14668,6 +14993,7 @@
    {
     "model": "WIT 4K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "SE": "listed"
     },
@@ -14735,6 +15061,7 @@
    {
     "model": "WIT 5K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "SE": "listed"
     },
@@ -14794,6 +15121,7 @@
    {
     "model": "WIT 6K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "SE": "listed"
     },
@@ -14853,6 +15181,7 @@
    {
     "model": "WIT 8K-HU",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "SE": "listed"
     },
@@ -16088,8 +16417,7 @@
    {
     "model": "AiOne-10S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16106,8 +16434,7 @@
    {
     "model": "AiOne-12S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16145,39 +16472,35 @@
     "model": "AiOne-3.6S-G3",
     "registers": {
      "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "AiOne-4.6S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "AiOne-5S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "AiOne-6S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "AiOne-8S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16257,8 +16580,7 @@
    {
     "model": "HiOne-10S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16282,8 +16604,7 @@
    {
     "model": "HiOne-12S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16321,39 +16642,35 @@
     "model": "HiOne-3.6S-G3",
     "registers": {
      "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "HiOne-4.6S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "HiOne-5S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "HiOne-6S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "HiOne-8S-G3",
     "registers": {
-     "AT": "listed with restrictions",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -16941,6 +17258,7 @@
     "registers": {
      "AT": "listed",
      "EE": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -16997,6 +17315,7 @@
     "registers": {
      "AT": "listed",
      "EE": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -17351,7 +17670,7 @@
      "AT": "listed with restrictions",
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -17497,6 +17816,20 @@
      "EE": "listed",
      "NL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN2000-506KTL-H1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SUN2000-506KTL-H3",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -18450,156 +18783,9 @@
   ],
   "models": [
    {
-    "model": "KeContact P30 a-series 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 a-series 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 c-series 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 c-series 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 Dienstwagen-Wallbox 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
     "model": "KeContact P30 Dienstwagen-Wallbox 22 kW",
     "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 PV EDITION 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 PV EDITION 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 x-series 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P30 x-series 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 MessEV 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 MessEV 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 MID 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 MID 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro MessEV 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro MessEV 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro MID 11 kW",
-    "registers": {
-     "AT": "listed, time-limited"
-    },
-    "trust": "exact"
-   },
-   {
-    "model": "KeContact P40 Pro MID 22 kW",
-    "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed with restrictions"
     },
     "trust": "exact"
    }
@@ -19197,7 +19383,7 @@
    {
     "model": "Plenticore MP M G3",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "exact"
    },
@@ -19266,7 +19452,7 @@
     "trust": "alias"
    },
    {
-    "model": "Plenticore plus 10",
+    "model": "PLENTICORE plus 10",
     "registers": {
      "AT": "listed",
      "CZ": "listed",
@@ -19473,6 +19659,18 @@
     "trust": "exact"
    }
   ]
+ },
+ {
+  "brand": "Kostal",
+  "family": "ENECTOR G2",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does Kostal ENECTOR G2 work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
  },
  {
   "brand": "Kostal",
@@ -21878,7 +22076,7 @@
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 10K T3-X; EK90 HS5- 10K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-10K T3-X; EK90 HS5-10K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
@@ -22179,14 +22377,14 @@
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 12K T3-X; EK90 HS5- 12K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-12K T3-X; EK90 HS5-12K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 12K T3-X- IE; EK90 HS5-12K T3-X-IE (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-12K T3-X-IE; EK90 HS5-12K T3-X-IE (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
@@ -22340,7 +22538,7 @@
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 15K T3-X; EK90 HS5- 15K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-15K T3-X; EK90 HS5-15K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
@@ -22494,7 +22692,7 @@
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 20K T3-X; EK90 HS5- 20K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-20K T3-X; EK90 HS5-20K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
@@ -22648,7 +22846,7 @@
     "trust": "alias"
    },
    {
-    "model": "EK70 HS5- 8K T3-X; EK90 HS5- 8K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
+    "model": "EK70 HS5-8K T3-X; EK90 HS5-8K T3-X (X=6/7/9/12/14/15/16/1 8/21/24/25/27/28/30/35 /36/40/42/45/50/54)",
     "registers": {
      "PL": "listed"
     },
@@ -23866,7 +24064,7 @@
     "trust": "alias"
    },
    {
-    "model": "HS2- 10K-T2-B-2 WiFi",
+    "model": "HS2-10K-T2-B-2 WiFi",
     "registers": {
      "PL": "listed"
     },
@@ -23880,7 +24078,7 @@
     "trust": "alias"
    },
    {
-    "model": "HS2- 10K-T2-B-3 WiFi",
+    "model": "HS2-10K-T2-B-3 WiFi",
     "registers": {
      "PL": "listed"
     },
@@ -23894,7 +24092,7 @@
     "trust": "alias"
    },
    {
-    "model": "HS2- 10K-T2-B-4 WiFi",
+    "model": "HS2-10K-T2-B-4 WiFi",
     "registers": {
      "PL": "listed"
     },
@@ -23908,7 +24106,7 @@
     "trust": "alias"
    },
    {
-    "model": "HS2- 10K-T2-B-5 WiFi",
+    "model": "HS2-10K-T2-B-5 WiFi",
     "registers": {
      "PL": "listed"
     },
@@ -23922,7 +24120,7 @@
     "trust": "alias"
    },
    {
-    "model": "HS2- 10K-T2-B-X WiFi (X=2, 3, 4, 5)",
+    "model": "HS2-10K-T2-B-X WiFi (X=2, 3, 4, 5)",
     "registers": {
      "PL": "listed"
     },
@@ -26445,9 +26643,10 @@
     "model": "Sigen PV Max 10.0 TP",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 10.0 TP BE",
@@ -26461,53 +26660,59 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 15.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 17.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 20.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 25.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 30.0 TP",
     "registers": {
      "AT": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 3.6 SP",
@@ -26542,27 +26747,30 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 6.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "Sigen PV Max 8.0 TP",
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    }
   ]
  },
@@ -26652,6 +26860,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26677,6 +26886,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26695,6 +26905,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26704,6 +26915,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26713,6 +26925,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26722,6 +26935,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26737,6 +26951,7 @@
     "model": "Sigen Hybrid 30.0 TP",
     "registers": {
      "AT": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26827,6 +27042,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26852,6 +27068,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -26870,6 +27087,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27041,7 +27259,8 @@
     "model": "SigenStor AC 10.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27056,7 +27275,8 @@
     "model": "SigenStor AC 12.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27064,7 +27284,8 @@
     "model": "SigenStor AC 15.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27072,7 +27293,8 @@
     "model": "SigenStor AC 17.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27080,7 +27302,8 @@
     "model": "SigenStor AC 20.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27088,7 +27311,8 @@
     "model": "SigenStor AC 25.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27096,6 +27320,7 @@
     "model": "SigenStor AC 30.0 TP",
     "registers": {
      "AT": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27132,7 +27357,8 @@
     "model": "SigenStor AC 5.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27140,7 +27366,8 @@
     "model": "SigenStor AC 6.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27148,7 +27375,8 @@
     "model": "SigenStor AC 8.0 TP",
     "registers": {
      "AT": "listed",
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -27262,6 +27490,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27278,6 +27507,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27287,6 +27517,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27296,6 +27527,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27305,6 +27537,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27314,6 +27547,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27322,6 +27556,7 @@
     "model": "SigenStor EC 30.0 TP",
     "registers": {
      "AT": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27359,6 +27594,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27368,6 +27604,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27377,6 +27614,7 @@
     "registers": {
      "AT": "listed",
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -27407,6 +27645,7 @@
     "model": "SigenStor Neo EC 10.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27425,6 +27664,7 @@
     "model": "SigenStor Neo EC 12.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27435,6 +27675,7 @@
     "model": "SigenStor Neo EC 15.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27469,6 +27710,7 @@
     "model": "SigenStor Neo EC 3.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27494,6 +27736,7 @@
     "model": "SigenStor Neo EC 4.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27512,6 +27755,7 @@
     "model": "SigenStor Neo EC 5.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27530,6 +27774,7 @@
     "model": "SigenStor Neo EC 6.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -27548,6 +27793,7 @@
     "model": "SigenStor Neo EC 8.0 TP",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -28895,6 +29141,13 @@
   ],
   "models": [
    {
+    "model": "HYD-10K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "HYD 10KTL-3PH",
     "registers": {
      "AT": "listed with restrictions",
@@ -28913,7 +29166,21 @@
     "trust": "alias"
    },
    {
+    "model": "HYD-12K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "HYD-14.9K-T1-A",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "HYD-15K-LT1",
     "registers": {
      "PL": "listed"
     },
@@ -28935,6 +29202,13 @@
      "EE": "listed",
      "NL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "HYD-20K-LT1",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -29122,6 +29396,13 @@
     "trust": "alias"
    },
    {
+    "model": "HYD-5K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "HYD 5KTL-3PH",
     "registers": {
      "AT": "listed with restrictions",
@@ -29164,6 +29445,20 @@
     "trust": "alias"
    },
    {
+    "model": "HYD-6.5K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "HYD-6K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "HYD 6KTL-3PH",
     "registers": {
      "AT": "listed with restrictions",
@@ -29175,6 +29470,13 @@
     "trust": "alias"
    },
    {
+    "model": "HYD-8K-LT1",
+    "registers": {
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
     "model": "HYD 8KTL-3PH",
     "registers": {
      "AT": "listed with restrictions",
@@ -29182,6 +29484,13 @@
      "EE": "listed",
      "NL": "listed",
      "SE": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "HYD-9.9K-LT1-A",
+    "registers": {
+     "PL": "listed"
     },
     "trust": "alias"
    },
@@ -29684,6 +29993,13 @@
     "model": "SOFAR 125KTLX-G4-A",
     "registers": {
      "AT": "listed, time-limited",
+     "PL": "listed"
+    },
+    "trust": "alias"
+   },
+   {
+    "model": "SOFAR 125KTLX-G4-ESS",
+    "registers": {
      "PL": "listed"
     },
     "trust": "alias"
@@ -30647,7 +30963,7 @@
    {
     "model": "EBI 125K-R",
     "registers": {
-     "AT": "listed with restrictions",
+     "AT": "listed, time-limited",
      "NL": "listed"
     },
     "trust": "exact"
@@ -30663,7 +30979,7 @@
    {
     "model": "EBI 215K-R",
     "registers": {
-     "AT": "listed with restrictions",
+     "AT": "listed, time-limited",
      "NL": "listed"
     },
     "trust": "alias"
@@ -31463,7 +31779,7 @@
     "registers": {
      "AT": "listed",
      "EE": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -32104,28 +32420,28 @@
    {
     "model": "Q.VOLT HYB-G3 3.7kW 1P",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "Q.VOLT HYB-G3 3.7kW 1P-D",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "Q.VOLT HYB-G3 5.0kW 1P",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "Q.VOLT HYB-G3 5.0kW 1P-D",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -32146,14 +32462,14 @@
    {
     "model": "Q.VOLT HYB-G3 6.0kW 1P",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "Q.VOLT HYB-G3 6.0kW 1P-D",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -32174,14 +32490,14 @@
    {
     "model": "Q.VOLT HYB-G3 7.5kW 1P",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "Q.VOLT HYB-G3 7.5kW 1P-D",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -34949,6 +35265,7 @@
     "model": "S6-EH3P100K10-NV-ND-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "PL": "listed",
      "SE": "listed"
     },
@@ -34958,6 +35275,7 @@
     "model": "S6-EH3P100K10-NV-YD-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -35018,6 +35336,7 @@
     "model": "S6-EH3P125K10-NV-ND-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "PL": "listed",
      "SE": "listed"
     },
@@ -35027,6 +35346,7 @@
     "model": "S6-EH3P125K10-NV-YD-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -35390,6 +35710,7 @@
     "model": "S6-EH3P80K10-NV-ND-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "PL": "listed",
      "SE": "listed"
     },
@@ -35399,6 +35720,7 @@
     "model": "S6-EH3P80K10-NV-YD-H",
     "registers": {
      "AT": "listed with restrictions",
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -35451,6 +35773,7 @@
    {
     "model": "S6-EH3P99.9K10-NV-ND-H",
     "registers": {
+     "CZ": "listed",
      "PL": "listed",
      "SE": "listed"
     },
@@ -35459,6 +35782,7 @@
    {
     "model": "S6-EH3P99.9K10-NV-YD-H",
     "registers": {
+     "CZ": "listed",
      "EE": "listed",
      "PL": "listed",
      "SE": "listed"
@@ -35727,6 +36051,7 @@
     "model": "S5-GR3P10K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35749,6 +36074,7 @@
     "model": "S5-GR3P12K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35756,14 +36082,16 @@
    {
     "model": "S5-GR3P13K",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "PL": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
     "model": "S5-GR3P15K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35772,6 +36100,7 @@
     "model": "S5-GR3P17K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35780,6 +36109,7 @@
     "model": "S5-GR3P20K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35788,6 +36118,7 @@
     "model": "S5-GR3P3K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35796,6 +36127,7 @@
     "model": "S5-GR3P4K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35804,6 +36136,7 @@
     "model": "S5-GR3P5K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35819,6 +36152,7 @@
     "model": "S5-GR3P6K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35834,6 +36168,7 @@
     "model": "S5-GR3P8K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35849,6 +36184,7 @@
     "model": "S5-GR3P9K",
     "registers": {
      "NL": "listed",
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35913,6 +36249,7 @@
    {
     "model": "S6-GC3P25K03-NV-ND",
     "registers": {
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35920,6 +36257,7 @@
    {
     "model": "S6-GC3P30K03-NV-ND",
     "registers": {
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35927,6 +36265,7 @@
    {
     "model": "S6-GC3P33K03-NV-ND",
     "registers": {
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -35934,6 +36273,7 @@
    {
     "model": "S6-GC3P36K03-NV-ND",
     "registers": {
+     "PL": "listed",
      "SE": "listed"
     },
     "trust": "alias"
@@ -37055,18 +37395,18 @@
   ],
   "models": [
    {
-    "model": "AC22E-01",
+    "model": "AC22E-01 (Mode A)",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    },
    {
-    "model": "AC22E-G2",
+    "model": "AC22E-G2 (Mode A)",
     "registers": {
-     "AT": "listed, time-limited"
+     "AT": "listed"
     },
-    "trust": "exact"
+    "trust": "alias"
    }
   ]
  },
@@ -37924,7 +38264,7 @@
     "trust": "exact"
    },
    {
-    "model": "SH100CX + Logger1000A- EU",
+    "model": "SH100CX + Logger1000A-EU",
     "registers": {
      "PL": "listed"
     },
@@ -37983,7 +38323,8 @@
    {
     "model": "SH10TA",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "SE": "listed"
     },
     "trust": "exact"
    },
@@ -37995,7 +38336,7 @@
     "trust": "exact"
    },
    {
-    "model": "SH110CX + Logger1000A- EU",
+    "model": "SH110CX + Logger1000A-EU",
     "registers": {
      "PL": "listed"
     },
@@ -38011,7 +38352,7 @@
     "trust": "alias"
    },
    {
-    "model": "SH125CX + Logger1000A- EU",
+    "model": "SH125CX + Logger1000A-EU",
     "registers": {
      "PL": "listed"
     },
@@ -38049,7 +38390,8 @@
    {
     "model": "SH15TA",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "SE": "listed"
     },
     "trust": "exact"
    },
@@ -38074,7 +38416,8 @@
    {
     "model": "SH20TA",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "SE": "listed"
     },
     "trust": "exact"
    },
@@ -38106,7 +38449,8 @@
    {
     "model": "SH25TA",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "SE": "listed"
     },
     "trust": "exact"
    },
@@ -38121,7 +38465,8 @@
    {
     "model": "SH30TA",
     "registers": {
-     "NL": "listed"
+     "NL": "listed",
+     "SE": "listed"
     },
     "trust": "exact"
    },
@@ -38171,7 +38516,7 @@
     "trust": "alias"
    },
    {
-    "model": "SH50CX + Logger1000A- EU",
+    "model": "SH50CX + Logger1000A-EU",
     "registers": {
      "PL": "listed"
     },
@@ -38303,7 +38648,7 @@
     "trust": "alias"
    },
    {
-    "model": "SH80CX + Logger1000A- EU",
+    "model": "SH80CX + Logger1000A-EU",
     "registers": {
      "PL": "listed"
     },
@@ -39123,7 +39468,7 @@
     "trust": "alias"
    },
    {
-    "model": "MultiPlus-II 48/10000/140-100/100",
+    "model": "MultiPlus-II 48/10000/140-100/100 (Anlage: 1 phasig)",
     "registers": {
      "AT": "listed, time-limited"
     },
@@ -39133,7 +39478,7 @@
     "model": "Multiplus-II 48/10000/140-100 230V",
     "registers": {
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -39152,10 +39497,10 @@
     "trust": "alias"
    },
    {
-    "model": "Multiplus-II 48/15000/200-100 230V",
+    "model": "Multiplus II 48/15000/200-100-230V",
     "registers": {
      "AT": "listed, time-limited",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -39223,7 +39568,7 @@
     "trust": "alias"
    },
    {
-    "model": "MultiPlus-II 48/4k5/55-32 230V GX",
+    "model": "MultiPlus-II 48/4k5/55-32 230V GX (Anlage: 1 phasig)",
     "registers": {
      "AT": "listed, time-limited"
     },
@@ -39235,7 +39580,7 @@
      "AT": "listed, time-limited",
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -39259,14 +39604,14 @@
      "AT": "listed, time-limited",
      "EE": "listed",
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
    {
     "model": "MultiPlus-II 48/5000/70-50 (GX) 230V",
     "registers": {
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -39285,21 +39630,21 @@
     "trust": "alias"
    },
    {
-    "model": "MultiPlus-II 48/6k5/100-50 230V",
+    "model": "MultiPlus-II 48/6k5/100-50 230V (Anlage: 1 phasig)",
     "registers": {
      "AT": "listed, time-limited"
     },
     "trust": "alias"
    },
    {
-    "model": "MultiPlus-II 48/6k5/100-50 230V GX",
+    "model": "MultiPlus-II 48/6k5/100-50 230V GX (Anlage: 1 phasig)",
     "registers": {
      "AT": "listed, time-limited"
     },
     "trust": "alias"
    },
    {
-    "model": "MultiPlus-II 48/8000/110-100/100",
+    "model": "MultiPlus-II 48/8000/110-100/100 (Anlage: 1 phasig)",
     "registers": {
      "AT": "listed, time-limited"
     },
@@ -39309,7 +39654,7 @@
     "model": "Multiplus-II 48/8000/110-100 230V",
     "registers": {
      "NL": "listed",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    },
@@ -39399,7 +39744,7 @@
     "model": "Quattro-II 48/5000/70-50/50 230V",
     "registers": {
      "AT": "listed, time-limited",
-     "SE": "listed"
+     "SE": "listed with restrictions"
     },
     "trust": "alias"
    }
@@ -39461,6 +39806,30 @@
   "faq": {
    "q": "Does Victron Energy Victron BLE work locally with Home Assistant?",
    "a": "Yes, according to the public sources: the HA core integration “Victron BLE” talks to it over the local network, read-only as far as we can tell."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
+  "brand": "Viessmann",
+  "family": "Charging Station 11 kW",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does Viessmann Charging Station 11 kW work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
+  "brand": "Viessmann",
+  "family": "Charging Station 22 kW",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does Viessmann Charging Station 22 kW work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
   },
   "registers": [],
   "models": []
@@ -40038,24 +40407,9 @@
   },
   "registers": [
    "AT",
-   "NL",
-   "PL"
+   "NL"
   ],
   "models": [
-   {
-    "model": "ZDA2501",
-    "registers": {
-     "PL": "listed"
-    },
-    "trust": "alias"
-   },
-   {
-    "model": "ZDA2502",
-    "registers": {
-     "PL": "listed"
-    },
-    "trust": "alias"
-   },
    {
     "model": "ZDA2503",
     "registers": {
@@ -40073,10 +40427,9 @@
    {
     "model": "ZDA2601",
     "registers": {
-     "AT": "listed",
-     "PL": "listed"
+     "AT": "listed"
     },
-    "trust": "alias"
+    "trust": "exact"
    },
    {
     "model": "ZDHYP2000",

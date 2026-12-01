@@ -188,6 +188,13 @@
   "first_seen": "2026-10-31",
   "source": "pv-magazine"
  },
+ "15MINUTENINTERVALLEN": {
+  "baseline": false,
+  "brand": "EcoFlow",
+  "code": "15-Minuten-Intervallen",
+  "first_seen": "2026-12-01",
+  "source": "pv-magazine-de"
+ },
  "17A5715": {
   "baseline": true,
   "brand": "Chint",
@@ -287,6 +294,41 @@
   "first_seen": "2026-10-31",
   "source": "evcc-releases"
  },
+ "28134": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "28134",
+  "first_seen": "2026-12-01",
+  "source": "fronius-products"
+ },
+ "28135": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "28135",
+  "first_seen": "2026-12-01",
+  "source": "fronius-products"
+ },
+ "28136": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "28136",
+  "first_seen": "2026-12-01",
+  "source": "fronius-products"
+ },
+ "28137": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "28137",
+  "first_seen": "2026-12-01",
+  "source": "fronius-products"
+ },
+ "28138": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "28138",
+  "first_seen": "2026-12-01",
+  "source": "fronius-products"
+ },
  "2919F74": {
   "baseline": true,
   "brand": "Chint",
@@ -334,6 +376,13 @@
   "brand": "Chint",
   "code": "2-Gigawattstunden-Batteriespeicher",
   "first_seen": "2026-11-16",
+  "source": "pv-magazine-de"
+ },
+ "2STUNDENSPEICHER": {
+  "baseline": false,
+  "brand": "EcoFlow",
+  "code": "2-Stunden-Speicher",
+  "first_seen": "2026-12-01",
   "source": "pv-magazine-de"
  },
  "30YEAR": {
@@ -728,6 +777,13 @@
   "first_seen": "2026-11-01",
   "source": "evcc-releases"
  },
+ "5KILOWATTSTUNDENMODUL": {
+  "baseline": false,
+  "brand": "EcoFlow",
+  "code": "5-Kilowattstunden-Modul",
+  "first_seen": "2026-12-01",
+  "source": "pv-magazine-de"
+ },
  "5NACH12INSOLVENZREPORT": {
   "baseline": false,
   "brand": "sonnen",
@@ -1035,6 +1091,13 @@
   "code": "8fca47d",
   "first_seen": "2026-10-31",
   "source": "evcc-releases"
+ },
+ "8KILOWATTSTUNDENMODUL": {
+  "baseline": false,
+  "brand": "EcoFlow",
+  "code": "8-Kilowattstunden-Modul",
+  "first_seen": "2026-12-01",
+  "source": "pv-magazine-de"
  },
  "91FA61D": {
   "baseline": false,
@@ -1554,6 +1617,13 @@
   "code": "c9fa4d9",
   "first_seen": "2026-10-31",
   "source": "evcc-releases"
+ },
+ "CALEO": {
+  "baseline": false,
+  "brand": "SolaX",
+  "code": "CALEO",
+  "first_seen": "2026-12-01",
+  "source": "solax-products"
  },
  "CC3FEB4": {
   "baseline": true,
