@@ -228,6 +228,18 @@
   "models": []
  },
  {
+  "brand": "ABL",
+  "family": "EVCC Controller",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does ABL EVCC Controller work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
   "brand": "Absina",
   "family": "Wallbox",
   "class": "wallbox",
@@ -1762,7 +1774,7 @@
   "curated": false,
   "faq": {
    "q": "Does Azimut Energy Azimut batteries work locally with Home Assistant?",
-   "a": "Yes, according to the public sources: the HACS integration “Azimut Energy” talks to it over the local network, read-only as far as we can tell."
+   "a": "Yes, according to the public sources: the HACS integration “Azimut Energy” talks to it over the local network and exposes settable entities, not only sensors."
   },
   "registers": [],
   "models": []
@@ -4821,6 +4833,18 @@
   "curated": false,
   "faq": {
    "q": "Does dé Wallbox 7 kW / 11 kW / 22 kW work locally with Home Assistant?",
+   "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
+  },
+  "registers": [],
+  "models": []
+ },
+ {
+  "brand": "E.ON",
+  "family": "Ladebox (EVSE101/201/203/205)",
+  "class": "wallbox",
+  "curated": false,
+  "faq": {
+   "q": "Does E.ON Ladebox (EVSE101/201/203/205) work locally with Home Assistant?",
    "a": "We found no Home Assistant integration for it; evcc supports it locally and lets evcc control it (needs an evcc sponsor token)."
   },
   "registers": [],
@@ -38978,7 +39002,7 @@
   "curated": false,
   "faq": {
    "q": "Does Tibber Pulse IR / Bridge (local) work locally with Home Assistant?",
-   "a": "Yes, according to the public sources: the HACS integration “Tibber Pulse Local (polling)” talks to it over the local network, read-only as far as we can tell."
+   "a": "Yes, according to the public sources: the HACS integration “Tibber Pulse Local (polling)” talks to it over the local network and exposes settable entities, not only sensors."
   },
   "registers": [],
   "models": []

@@ -476,6 +476,13 @@
   "first_seen": "2026-10-31",
   "source": "sofar-pv-inverters"
  },
+ "380KILOVOLTNETZINFRASTRUKTUR": {
+  "baseline": false,
+  "brand": "Sungrow",
+  "code": "380-Kilovolt-Netzinfrastruktur",
+  "first_seen": "2026-12-07",
+  "source": "pv-magazine-de"
+ },
  "38AE402": {
   "baseline": false,
   "brand": "ABL",
@@ -656,6 +663,13 @@
   "brand": "Chint",
   "code": "4-Stunden-Speicher",
   "first_seen": "2026-11-16",
+  "source": "pv-magazine-de"
+ },
+ "4STUNDENSPEICHERS": {
+  "baseline": false,
+  "brand": "Sungrow",
+  "code": "4-Stunden-Speichers",
+  "first_seen": "2026-12-07",
   "source": "pv-magazine-de"
  },
  "4YOU4BUSINESS": {
@@ -2472,6 +2486,13 @@
   "first_seen": "2026-10-31",
   "source": "evcc-releases"
  },
+ "IDW111D": {
+  "baseline": false,
+  "brand": "SolaX",
+  "code": "IDW111-D",
+  "first_seen": "2026-12-07",
+  "source": "solax-products"
+ },
  "IDW131": {
   "baseline": true,
   "brand": "SolaX",
@@ -3987,11 +4008,32 @@
   "first_seen": "2026-10-31",
   "source": "deye-products"
  },
+ "SYMO1503208": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-15-0-3-208",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
+ "SYMO303M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-3-0-3-M",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMO303MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-3-0-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMO303S": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-3-0-3-S",
+  "first_seen": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMO303SWLANLANWEBSERVER": {
@@ -4001,11 +4043,27 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMO373M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-3-7-3-M",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMO373MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-3-7-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMO373S": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-3-7-3-S",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMO373SWLANLANWEBSERVER": {
@@ -4015,11 +4073,27 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMO453M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-4-5-3-M",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMO453MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-4-5-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMO453S": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-4-5-3-S",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMO453SWLANLANWEBSERVER": {
@@ -4029,11 +4103,25 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMO503M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-5-0-3-M",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMO503MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-5-0-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMO603M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-6-0-3-M",
+  "first_seen": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMO603MWLANLANWEBSERVER": {
@@ -4043,11 +4131,26 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMO703M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-7-0-3-M",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMO703MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-7-0-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMO823M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-8-2-3-M",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMO823MWLANLANWEBSERVER": {
@@ -4057,6 +4160,13 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMOADVANCED1003208240": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-10-0-3-208-240",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMOADVANCED1003MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
@@ -4064,11 +4174,26 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMOADVANCED1203208240": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-12-0-3-208-240",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMOADVANCED1203208240REPLACEMENT": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-ADVANCED-12-0-3-208-240-REPLACEMENT",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMOADVANCED1253M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-12-5-3-M",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMOADVANCED1253MWLANLANWEBSERVER": {
@@ -4085,11 +4210,26 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMOADVANCED1503M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-15-0-3-M",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMOADVANCED1503MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-ADVANCED-15-0-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMOADVANCED1753M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-17-5-3-M",
+  "first_seen": "2026-12-07",
+  "listed": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMOADVANCED1753MWLANLANWEBSERVER": {
@@ -4106,11 +4246,32 @@
   "first_seen": "2026-10-31",
   "source": "fronius-products"
  },
+ "SYMOADVANCED2003M": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-20-0-3-M",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
  "SYMOADVANCED2003MWLANLANWEBSERVER": {
   "baseline": true,
   "brand": "Fronius",
   "code": "SYMO-ADVANCED-20-0-3-M-WLANLANWEBSERVER",
   "first_seen": "2026-10-31",
+  "source": "fronius-products"
+ },
+ "SYMOADVANCED2273480": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-22-7-3-480",
+  "first_seen": "2026-12-07",
+  "source": "fronius-products"
+ },
+ "SYMOADVANCED2403480": {
+  "baseline": false,
+  "brand": "Fronius",
+  "code": "SYMO-ADVANCED-24-0-3-480",
+  "first_seen": "2026-12-07",
   "source": "fronius-products"
  },
  "SYMOADVANCED2403480REPLACEMENT": {

@@ -42,4 +42,5 @@ tibber
 v2c
 victron
 wallbox
+zendure
 zeversolar

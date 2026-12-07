@@ -1,17 +1,17 @@
 {
  "deye-products": {
   "changed": "2026-11-30",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 108,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "ce4c98162ee93ce62e136b18ddf876113e1cb4909deb46718f9c42e3d4f1d382",
+  "sha256": "5a0e748783af049a42661609ec97be015bd859d9eff963defb2c750e489dcbd7",
   "status": "unchanged items"
  },
  "evcc-releases": {
   "changed": "2026-11-09",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "RuntimeError: robots.txt disallows this user agent",
   "etag": "W/\"f166d88757f2008c8d76453db1d6161c\"",
   "items": 10,
@@ -23,7 +23,7 @@
  },
  "evcc-templates": {
   "changed": "2026-11-09",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "RuntimeError: robots.txt disallows this user agent",
   "etag": "\"c504ded69bbf1e6a0bb700713d9f6ee7\"",
   "items": 20,
@@ -35,59 +35,59 @@
  },
  "foxess-products": {
   "changed": "2026-11-23",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 58,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "d6cb417749db8ecd44af7d49265ccf4a10682cea57c479b61fde8f7b7f189f1d",
+  "sha256": "4482627b7e8a7208ac9469cc311b356848ab4133c23a59488889511f523b432f",
   "status": "unchanged items"
  },
  "fronius-products": {
-  "changed": "2026-12-01",
-  "checked": "2026-12-01",
+  "changed": "2026-12-07",
+  "checked": "2026-12-07",
   "error": "",
   "items": 135,
   "kind": "sitemap",
-  "new": 5,
-  "sha256": "c9b200aab286860df74ef26aa6342acb5dc1c1a23e493cc9753b4e6b91c48d77",
+  "new": 24,
+  "sha256": "65d2516005318c5cb5219d35265889efbacac231f1fbae9ba5d6d1c950976cd3",
   "status": "changed"
  },
  "goodwe-pages": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 17,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "86f33100f5c38cd15869528cd23f432d412cda1c344637f9b07353d0910bb44c",
+  "sha256": "0e0bbf2e4c2fb22439bcd331b3b331097a813271fd10f79f6875cf1bd7ee69f2",
   "status": "unchanged items"
  },
  "ha-integrations": {
-  "changed": "2026-11-09",
-  "checked": "2026-12-01",
+  "changed": "2026-12-07",
+  "checked": "2026-12-07",
   "error": "",
-  "etag": "\"d86c3af312e38bcc51736c4bf315a9d3e2c3f5a4e391d612747313bd257d7940\"",
-  "items": 45,
+  "etag": "\"959ed4243a116a6b7c0daa732f120d6958b47a7447c32ebe12f8c40242bd122d\"",
+  "items": 46,
   "kind": "keys",
   "last_modified": "",
-  "new": 0,
-  "sha256": "26370e27763761345c835df629f61a81f6dde80c4b24dde3ded22aa6cb29bd1a",
-  "status": "unchanged items"
+  "new": 1,
+  "sha256": "6f9527fbb83ba8fc7dccfb35f9a48fbbaad95b964f411f373aab27e64b69c5ae",
+  "status": "changed"
  },
  "hacs-integrations": {
-  "changed": "2026-12-01",
-  "checked": "2026-12-01",
+  "changed": "2026-12-07",
+  "checked": "2026-12-07",
   "error": "",
-  "etag": "\"0dcaa0f14a50570d8befae0a14902f5b\"",
-  "items": 634,
+  "etag": "\"99fabd909253d8bd9b0c6912b5e0b56a\"",
+  "items": 636,
   "kind": "keys",
-  "last_modified": "Tue, 01 Dec 2026 20:35:46 GMT",
-  "new": 1,
-  "sha256": "d8ac231f7a5cc802ce8daf853d0577a695a868d6b5ef31bd5ea464f157680f93",
+  "last_modified": "Mon, 07 Dec 2026 12:31:44 GMT",
+  "new": 2,
+  "sha256": "ef4868f73020625290f909c94502d1084b757f6b4d69b4d403c81e685ff70b61",
   "status": "changed"
  },
  "hoymiles-releases": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 28,
   "kind": "sitemap",
@@ -96,7 +96,7 @@
   "status": "unchanged items"
  },
  "kostal-countries": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 11,
@@ -107,52 +107,52 @@
   "status": "unchanged (304)"
  },
  "kostal-pages": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 13,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "50a58b53cdfa4db755727632fc9aaa9ebffa62a2c79c4a260e60cd3f055b1f19",
+  "sha256": "82a4ecd82c50936dcdd09155cb41d365a721de5d6503b2db2b10136fc022ef78",
   "status": "unchanged items"
  },
  "pv-magazine": {
   "changed": "2026-11-30",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 0,
   "kind": "feed",
-  "last_modified": "Tue, 01 Dec 2026 22:59:04 GMT",
+  "last_modified": "Mon, 07 Dec 2026 15:30:11 GMT",
   "new": 0,
-  "sha256": "d355861f0fe3fbfae459d7905a18b46097af341c2f588a2bdeb188d737db1294",
+  "sha256": "d259a4b9ae53454f8d3d12113da3eb32780e672ef1059985138c458f26cfcd0d",
   "status": "unchanged items"
  },
  "pv-magazine-de": {
-  "changed": "2026-12-01",
-  "checked": "2026-12-01",
+  "changed": "2026-12-07",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 1,
   "kind": "feed",
-  "last_modified": "Tue, 01 Dec 2026 22:59:03 GMT",
+  "last_modified": "Mon, 07 Dec 2026 15:14:14 GMT",
   "new": 1,
-  "sha256": "55e0e57f5cff498dc2f13f80396aa01286c4dd7f5181433a7bfcb8197c87e14d",
+  "sha256": "ce530eb8cb34f5619a55063577c0b53aaa83b38fab0ed4fee61f0ab378fdfb1a",
   "status": "changed"
  },
  "pv-tech": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
-  "etag": "W/\"58e057806e5de152290f9eaa1a1fd247\"",
+  "etag": "W/\"eb7339fb0a65a92ab1c3f9e26a816544\"",
   "items": 0,
   "kind": "feed",
-  "last_modified": "Tue, 01 Dec 2026 14:47:34 GMT",
+  "last_modified": "Mon, 07 Dec 2026 15:05:32 GMT",
   "new": 0,
-  "sha256": "1ad819fe6c49b6463922324c2ad2c51bd3df374ee653f92b597ebbbc374a8922",
+  "sha256": "89b01d0c4475ceb3f6eebb0746a347d0397282f49cf34276d6cdcf62ef085a4c",
   "status": "unchanged items"
  },
  "reg-ie": {
   "changed": "2026-11-30",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 1,
@@ -163,32 +163,32 @@
   "status": "unchanged items"
  },
  "registers": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "files": {
    "be_c10_26.xlsx": "7f06490c154dbadf2a4eecfcddfa1a22a45b99528d28199749e9029f9963e8a7",
    "cz_seznam.xlsx": "525baa5437744b6841f076f6847558488603049f4b97b58ea87407e7fdadfa7c",
-   "ee_inverterite-nimekiri.html": "83046774d9a67b6aa8c39895df534dbdd89770a67c111ba50269215f872b1ab0",
-   "nl_electrical_storage.xlsx": "dd5af123e121d4d752be70a257e59da73857a05809dd4d3c8129c31b6374a34c",
-   "nl_power_generating.xlsx": "13e2d16ec6be722c8c8cbb253d411e1164b73b9ea80735c184a5d829ab1b80b2",
-   "pl__2026-12-01-Wykaz-urzadzen_1.3.pdf": "7341a218de208066cbfe21e828759d6bb6d594479ee45e6a5baae77bf2d3346d",
-   "se__rikta-ratt-26-11-23.csv": "65aa07bfcf0a21af61d2ed9ebe36bc1993f99999a974c5fb4a1ab2ad356de90a"
+   "ee_inverterite-nimekiri.html": "f7d1a6a1a1ffd814634248b67e294bb092c313878fa5591d8f0a489463021305",
+   "nl_electrical_storage.xlsx": "d80679b385ff965e0ff6c178ec2b373ebaf11747b4bfa54d486a112f443584a8",
+   "nl_power_generating.xlsx": "b5d93ad28f852b271c545c3b3a4ccd34721cbea19baf85cea128ed34544d046f",
+   "pl__2026-12-07-Wykaz-urzadzen_1.3.pdf": "8b93034958dfd1e5e525f5494c3bb88a44b798e3a99890373cc4d43a1d7baee6",
+   "se__rikta-ratt-26-12-07.csv": "4b22007da44dd943e24aaae9517ca8dd80a74d5ed788e0d16832af99251b73ff"
   },
-  "items": 0,
+  "items": 195,
   "kind": "registers",
   "status": "changed"
  },
  "sma-products": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 29,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "c3a245985c503a7985ed5a9084f46cb723f8a38561470a9d701c8660bef2b45a",
+  "sha256": "299bd609ca8726649ac8800dfcbb76230840dd9bf107d99c4878e21f84198de8",
   "status": "unchanged items"
  },
  "sofar-pv-inverters": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 6,
@@ -199,7 +199,7 @@
   "status": "unchanged (same content)"
  },
  "sofar-storage-inverters": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 6,
@@ -211,42 +211,42 @@
  },
  "solarserver": {
   "changed": "2026-11-16",
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "etag": "",
   "items": 0,
   "kind": "feed",
   "last_modified": "",
   "new": 0,
-  "sha256": "16a0e8d614a13ab2ee77294bd713c664d3d7b484033e37eb486dbc2814fff5f9",
+  "sha256": "6b20e66d7817324eb4ff39bcc25b4fc7b594a2330ed0c93d543620e0f7c9735e",
   "status": "unchanged items"
  },
  "solax-products": {
-  "changed": "2026-12-01",
-  "checked": "2026-12-01",
+  "changed": "2026-12-07",
+  "checked": "2026-12-07",
   "error": "",
-  "items": 108,
+  "items": 109,
   "kind": "sitemap",
   "new": 1,
-  "sha256": "2b44cc33bb4a731c27cd8f2c0ce954e32c5ac0107b55d8859018c977ee8ad25c",
+  "sha256": "64858dd629fe1a1ac2118f9e80f9480566a41787ad5fb1bb82823754202f3256",
   "status": "changed"
  },
  "solis-products": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 14,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "1d7bee9bc93b430e9f59f404d6101c8ad353458758b890f4ad08449cb33c7795",
+  "sha256": "04a43b9d3b7c232580e41845c86c8deb81dd414fc21a977644317b42bd2f3999",
   "status": "unchanged items"
  },
  "victron-products": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-07",
   "error": "",
   "items": 38,
   "kind": "sitemap",
   "new": 0,
-  "sha256": "b36620c6f44fe4e53ece67fc2f2534f59ff02e8d75262a522d113d9151fae408",
+  "sha256": "060b2d83ce2a5d69bb49a6c79e686c815ec4d99cacb5139ecf12827a4af92b61",
   "status": "unchanged items"
  }
 }

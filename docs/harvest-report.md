@@ -1,27 +1,28 @@
 # Datasheet harvest
 
-*2026-12-01. Written by `tools/specs/harvest.py`; recipes in `tools/specs/harvest.yaml`, the manifest in `data/specs/harvest.json` (+ `harvest-edge.json` from madis-pc). Drafts: `data/specs/_drafts/<brand>.yaml` - unreviewed, never read by the site.*
+*2026-12-07. Written by `tools/specs/harvest.py`; recipes in `tools/specs/harvest.yaml`, the manifest in `data/specs/harvest.json` (+ `harvest-edge.json` from madis-pc). Drafts: `data/specs/_drafts/<brand>.yaml` - unreviewed, never read by the site.*
 
 ## Sheets per maker
 
 | maker | route | run | listed | datasheets | in cache | new this run | changed | listed, not fetched (robots) | failed | table not read | register models a sheet covers |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Deye | http | 2026-12-01 | 353 | 36 | 37 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Fox ESS | http | 2026-12-01 | 371 | 66 | 119 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| GoodWe | http | 2026-12-01 | 13 | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Growatt | http | 2026-12-01 | 479 | 372 | 0 | 0 | 0 | 372 | 0 | 0 | 0 / 0 |
-| Hoymiles | http | 2026-12-01 | 1098 | 150 | 0 | 0 | 0 | 150 | 0 | 0 | 0 / 0 |
-| Sofar | http | 2026-12-01 | 47 | 47 | 47 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
-| Solis | http | 2026-12-01 | - | - | 0 | - | - | - | **route failed**: RuntimeError: navbar API HTTP 500 | - | - |
-| Sungrow | http | 2026-12-01 | 57 | 57 | 59 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Deye | http | 2026-12-07 | 359 | 36 | 37 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Fox ESS | http | 2026-12-07 | 376 | 66 | 119 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| GoodWe | http | 2026-12-07 | 12 | 12 | 13 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Growatt | http | 2026-12-07 | 482 | 376 | 0 | 0 | 0 | 376 | 0 | 0 | 0 / 0 |
+| Hoymiles | http | 2026-12-07 | 1098 | 150 | 0 | 0 | 0 | 150 | 0 | 0 | 0 / 0 |
+| Sofar | http | 2026-12-07 | 47 | 47 | 47 | 0 | 0 | 0 | 0 | 0 | 0 / 0 |
+| Solis | http | 2026-12-07 | - | - | 0 | - | - | - | **route failed**: RuntimeError: navbar API HTTP 500 | - | - |
+| Sungrow | http | 2026-12-07 | 57 | 57 | 60 | 1 | 0 | 0 | 0 | 1 | 0 / 0 |
 | Kostal | edge | 2026-11-01 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 / 119 |
 | SMA | edge | 2026-11-01 | 47 | 45 | 45 | 45 | 0 | 0 | 0 | 40 | 30 / 184 |
 | SolaX | edge | 2026-11-01 | 9 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 / 605 |
 
 "register models a sheet covers": models of that maker in the register snapshot (`web/.data/registers.json`) whose code matches a model column of any harvested sheet - what the drafts could give the site once reviewed. The live `data/specs/` numbers are in the README.
 
-## New sheets (46)
+## New sheets (47)
 
+- Sungrow: https://info-support.sungrowpower.com/product-material/032b8ff1-1ac5-42b4-92f9-ff7092773785.pdf - 1 model columns, 0 register models
 - Kostal: https://www.kostal-solar-electric.com/fileadmin/downloadcenter/kse/DB/KSEM-KEM/DB_KSEM-G2_en.pdf - table not read
 - SMA: https://files.sma.de/downloads/CELLULARMODEM-DS-en-19.pdf - table not read
 - SMA: https://files.sma.de/downloads/MC-Boxen-DS-en-20.pdf - table not read
@@ -78,8 +79,9 @@ none
 
 - Solis: route `solis`: RuntimeError: navbar API HTTP 500
 
-## Sheets whose table could not be read (41)
+## Sheets whose table could not be read (42)
 
+- Sungrow: 032b8ff1-1ac5-42b4-92f9-ff7092773785.pdf (https://info-support.sungrowpower.com/product-material/032b8ff1-1ac5-42b4-92f9-ff7092773785.pdf) - title only, no table columns
 - Kostal: DB_KSEM-G2_en.pdf (https://www.kostal-solar-electric.com/fileadmin/downloadcenter/kse/DB/KSEM-KEM/DB_KSEM-G2_en.pdf) - no model columns found
 - SMA: CELLULARMODEM-DS-en-19.pdf (https://files.sma.de/downloads/CELLULARMODEM-DS-en-19.pdf) - no model columns found
 - SMA: MC-Boxen-DS-en-20.pdf (https://files.sma.de/downloads/MC-Boxen-DS-en-20.pdf) - no model columns found
@@ -122,7 +124,7 @@ none
 - SMA: c91e26b2_STPxx-50-DS-en-24.pdf (https://files.sma.de/downloads/STPxx-50-DS-en-24.pdf) - no model columns found
 - SMA: STPxx-80-DS-en-11.pdf (https://files.sma.de/downloads/STPxx-80-DS-en-11.pdf) - no model columns found
 
-## Listed, not fetched (robots.txt) (522)
+## Listed, not fetched (robots.txt) (526)
 
 - Growatt: https://en.growatt.com/upload/file/20220808/4e89e43b3290828dc7f7f2edec0e0bbe.pdf
 - Growatt: https://en.growatt.com/upload/file/20220808/68d5ede867aea7484d9687e0745c0536.pdf
@@ -180,7 +182,7 @@ none
 - Growatt: https://en.growatt.com/upload/file/ACE_209H-2H_Datasheet_EN_202405.pdf
 - Growatt: https://en.growatt.com/upload/file/ACE_209H-2H_Datasheet_EN_2026.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP%2010.0L-B1_Datasheet_202611.pdf
-- Growatt: https://en.growatt.com/upload/file/ALP%2020.0L-B1_Datasheet_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/ALP%2020.0L-B1_Datasheet_202612.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP%205.5L-B1_Datasheet_202611.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP_18.0L-B1_Datasheet_Preliminary%20Version_20261106.pdf
 - Growatt: https://en.growatt.com/upload/file/ALP_18.0L-B2_Datasheet_Preliminary%20Version_20261111.pdf
@@ -224,8 +226,8 @@ none
 - Growatt: https://en.growatt.com/upload/file/AXE%2050.0&60.0H-1HT-S1_EU_Datasheet_EN_202504.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE%2075.0H-1HR-E1%20_Datasheet_EN.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE%2080~261H-2HS-S1%20Datasheet_EN_202609.pdf
-- Growatt: https://en.growatt.com/upload/file/AXE%2088-286H-2HS-S1_Datasheet_EN_202610(AP&MEA&LA%20Ver).pdf
-- Growatt: https://en.growatt.com/upload/file/AXE%2088-286H-2HS-S1_Datasheet_EN_202610(EU%20Ver).pdf
+- Growatt: https://en.growatt.com/upload/file/AXE%2088-286H-2HS-S1_Datasheet_EN_202610(APAC%20Ver).pdf
+- Growatt: https://en.growatt.com/upload/file/AXE%2088-286H-2HS-S1_Datasheet_EN_202612(EU%20Ver).pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_30.0~60.0H-1HC-E1_EU_Datasheet_EN_202410.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_30.0~60.0H-1HR-E1_EU_Datasheet_EN_202410.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_30.0~60.0H-2HC-E1_EU_Datasheet_EN_202410.pdf
@@ -238,10 +240,10 @@ none
 - Growatt: https://en.growatt.com/upload/file/AXE_5.0L_Modular_Battery_New_Datasheet_EN_202412.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_5.0L_Modular_Battery_New_Datasheet_EN_202506.pdf
 - Growatt: https://en.growatt.com/upload/file/AXE_50.0&60.0H-1HT-E1_EU_Datasheet_EN_202410.pdf
-- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166K-XHU%20Hybrid%20Inverter%20+%20ACE%20261H-2H%20Battery%20System%20Datasheet_EN_202611.pdf
-- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202611.pdf
+- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166kW%20Hybrid%20Inverter%20+%20ACE%20261H-2H%20EU%20%20Battery%20System%20Datasheet_EN_202612.pdf
+- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%20125~166kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202612.pdf
 - Growatt: https://en.growatt.com/upload/file/C&I%20WIT%2063~125kW%20Hybrid%20Inverter%20+%20AXE%2080~261H-2H%20Battery%20System%20Datasheet_EN_202610.pdf
-- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%2063~125kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202610.pdf
+- Growatt: https://en.growatt.com/upload/file/C&I%20WIT%2063~125kW%20Hybrid%20Inverter%20+%20AXE%2088~286H-2H%20Battery%20System%20Datasheet_EN_202612.pdf
 - Growatt: https://en.growatt.com/upload/file/Datasheet_AURA%205000_20260409.pdf
 - Growatt: https://en.growatt.com/upload/file/Datasheet_NODE%205000_202606.pdf
 - Growatt: https://en.growatt.com/upload/file/EU_SYN_400E-30_Datasheet_EN_202306.pdf
@@ -280,6 +282,7 @@ none
 - Growatt: https://en.growatt.com/upload/file/Hope_5.5L-A1_Datasheet_EN_202401.pdf
 - Growatt: https://en.growatt.com/upload/file/INFINITY%201000%20Pro_Datasheet.pdf
 - Growatt: https://en.growatt.com/upload/file/INFINITY_1000_Datasheet_202509.pdf
+- Growatt: https://en.growatt.com/upload/file/INFINITY_2000_PRO_Datasheet%20_EU_20240223.pdf
 - Growatt: https://en.growatt.com/upload/file/MAC_50-70KTL3-LV-MV_Datasheet_EN_202305.pdf
 - Growatt: https://en.growatt.com/upload/file/MAX_100-125KTL3-X2_LV_Datasheet_202305.pdf
 - Growatt: https://en.growatt.com/upload/file/MAX_100-125KTL3-X_LV_Datasheet_202305.pdf
@@ -414,8 +417,8 @@ none
 - Growatt: https://en.growatt.com/upload/file/SPM_8000-10000TL-HU_Datasheet_EN_202601.pdf
 - Growatt: https://en.growatt.com/upload/file/SYN_100-XH-30_Datasheet_EN_202310.pdf
 - Growatt: https://en.growatt.com/upload/file/SYN_100-XH-30_Datasheet_EN_202612.pdf
-- Growatt: https://en.growatt.com/upload/file/SYN_200-XH-US-13A_Datasheet_EN_202402.pdf
-- Growatt: https://en.growatt.com/upload/file/SYN_200-XH-US_Datasheet_EN_202403.pdf
+- Growatt: https://en.growatt.com/upload/file/SYN_200-XH-US-13A_Datasheet_EN.pdf
+- Growatt: https://en.growatt.com/upload/file/SYN_200-XH-US_Datasheet_EN.pdf
 - Growatt: https://en.growatt.com/upload/file/SYN_360-680U-US_Datasheet_EN_202307.pdf
 - Growatt: https://en.growatt.com/upload/file/SYN_50-XH-10+Datasheet_EN_202310.pdf
 - Growatt: https://en.growatt.com/upload/file/SYN_50-XH-10_Datasheet_EN_202412.pdf
@@ -423,8 +426,7 @@ none
 - Growatt: https://en.growatt.com/upload/file/Shine4G-F_Datasheet-2509.pdf
 - Growatt: https://en.growatt.com/upload/file/Shine4G-F_Datasheet_EN_202408.pdf
 - Growatt: https://en.growatt.com/upload/file/Shine4G-X_Datasheet_EN_202108.pdf
-- Growatt: https://en.growatt.com/upload/file/ShineGPRS-F_Datasheet_EN_202108.pdf
-- ... 222 more in the manifest
+- ... 226 more in the manifest
 
 ## Blocked, by rule
 
@@ -436,4 +438,5 @@ none
 
 ## Log
 
+- goodwe: page https://en.goodwe.com/ht-series-three-phase-utility-scale-solar-inverter HTTP 404
 - hoymiles: 22 series, 68 products, 1098 files listed

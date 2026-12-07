@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-07",
+  "added": [
+   "evcc:abl-evcc:EVCC Controller:ABL | EVCC Controller",
+   "evcc:abl-evcc:Ladebox (EVSE101/201/203/205):E.ON | Ladebox (EVSE101/201/203/205)"
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "row": "hacs:azimut-energy/azimut-ha-integration:Azimut Energy | Azimut batteries",
+    "field": "control",
+    "old": "read",
+    "new": "write"
+   },
+   {
+    "row": "hacs:marq24/ha-tibber-pulse-local:Tibber | Pulse IR / Bridge (local)",
+    "field": "control",
+    "old": "read",
+    "new": "write"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "added": [
    "evcc:bender-cc:ICC1314:Bender | ICC1314",

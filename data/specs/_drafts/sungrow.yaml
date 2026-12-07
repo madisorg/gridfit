@@ -142,6 +142,12 @@ sources:
   title: SH10/12/15TA Datasheet
   sha256: 633a55199fe82baf9f594d646e12b10a5dc0d1fb5e52f2eb8cfb746af6a2f54d
   seen: '2026-11-30'
+- id: 032b8ff1-1ac5-42b4-92f9-ff7092773785
+  url: https://info-support.sungrowpower.com/product-material/032b8ff1-1ac5-42b4-92f9-ff7092773785.pdf
+  file: 032b8ff1-1ac5-42b4-92f9-ff7092773785.pdf
+  title: SG125CX-P3 Datasheet
+  sha256: 9c6f1265f06441a60169238310c666e34a00612178859b9a4d9572e6a031fc75
+  seen: '2026-12-07'
 models:
 - code: SG320HX
   mppt: null
@@ -507,5 +513,15 @@ models:
   phases: null
   pv_kw: null
   source: f419fe49-2960-4bb3-a480-cf8f85b6b63a
+  raw: {}
+  note: 'single-model sheet: the code is from the title, the values are to be read by hand'
+- code: SG125CX-P3
+  mppt: null
+  ac_kw: null
+  ac_kva: null
+  ac_a: null
+  phases: null
+  pv_kw: null
+  source: 032b8ff1-1ac5-42b4-92f9-ff7092773785
   raw: {}
   note: 'single-model sheet: the code is from the title, the values are to be read by hand'
